@@ -1,6 +1,6 @@
-## Users stories : 
+# Users stories : 
 
-# Utilisateurs non inscrits
+## Utilisateurs non inscrits
 
 1. En tant qu'utilisateur non inscrit je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande.
 2. En tant qu'utilisateur non inscrit je souhaite pouvoir m'inscrire afin d'enregistrer mes choix de matériels.
@@ -11,7 +11,7 @@
 7. En tant qu'utilisateur non inscrit je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
 8. En tant qu'utilisateur non inscrit je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.
 
-# Utilisateurs inscrits
+## Utilisateurs inscrits
 
 1. En tant qu'utilisateur inscrit je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande.
 2. En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin d'enregistrer mes choix de matériels.
