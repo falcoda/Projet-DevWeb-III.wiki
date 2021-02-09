@@ -24,4 +24,8 @@
 9. En tant qu'utilisateur inscrit je souhaite avoir accès à mes commandes passées afin de garder un historique de mes commandes.
 10. En tant qu'utilisateur inscrit je souhaite avoir accès à mes commandes enregistrées afin de ne pas devoir les réencoder.
 
+## Responsable de L'ASBL
 
+1. En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste du matériel loué afin de voir quel matériel est disponible.
+2. En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des utilisateurs inscrits afin de les contacter facilement.
+3. En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des commandes afin d'organiser l'agenda.
