@@ -29,3 +29,4 @@
 1. En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste du matériel loué afin de voir quel matériel est disponible.
 2. En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des utilisateurs inscrits afin de les contacter facilement.
 3. En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des commandes afin d'organiser l'agenda.
+4. En tant que responsable de l'ASBL je souhaite pouvoir rajouter du matériel sur le site afin de ne pas devoir passer par créateur du site.
