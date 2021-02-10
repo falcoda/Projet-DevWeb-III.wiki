@@ -32,3 +32,4 @@
 3. En tant que responsable de l'ASBL je souhaite pouvoir rajouter du matériel sur le site afin de ne pas devoir passer par créateur du site.
 4. En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des utilisateurs inscrits afin de les contacter facilement.
 
+## Toutes les users stories
