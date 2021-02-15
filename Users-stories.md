@@ -45,8 +45,6 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 2. En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des commandes afin d'organiser l'agenda.
 3. En tant que responsable de l'ASBL je souhaite pouvoir rajouter du matériel sur le site afin de ne pas devoir passer par créateur du site.
 4. En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des utilisateurs inscrits afin de les contacter facilement.
-(modifier des utilisateurs, calendrier(vacance),ajouter du mats, modifier le nombre de matos) 
-
 
 # Toutes les users stories : 
 
