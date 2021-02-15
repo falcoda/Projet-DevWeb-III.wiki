@@ -1,5 +1,17 @@
 # Users stories : 
-(presenter les utilisateurs)
+
+# Presentation des utilisateurs 
+
+## Utilisateurs non inscrits (NI)
+Les utilisateurs non inscrits sonts de potentiels clients, n'ayants pas encore effectué d'inscription sur le site. Ceux-ci ont accès à beaucoup de fonctionnalités. Néanmois certaines options ne sont disponible que pour les utilisateurs inscrits.
+
+## Utilisateurs inscrits  (I)
+Il s'agit des utilisateurs ayants finalisés leurs inscriptions sur le site. Ils disposent de quelques fonctionnalités en plus tel que la sauvegarde de leurs commandes ainsi qu'un historiques de leurs locations.
+
+## Responsable de L'ASBL (R)
+Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes sur le site. Ceux-ci sont les membres de l'asbl en charge de la gestion du site web.
+
+# Users stories triés par utilisateurs
 
 ## Utilisateurs non inscrits
 
@@ -34,4 +46,29 @@
 3. En tant que responsable de l'ASBL je souhaite pouvoir rajouter du matériel sur le site afin de ne pas devoir passer par créateur du site.
 4. En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des utilisateurs inscrits afin de les contacter facilement.
 (modifier des utilisateurs, calendrier(vacance),ajouter du mats, modifier le nombre de matos) 
-## Toutes les users stories
+
+
+# Toutes les users stories : 
+
+1. (NI et I) En tant qu'utilisateur je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.
+2. (NI et I) En tant qu'utilisateur je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande.(informer??)
+3. (R) En tant que responsable de l'ASBL je souhaite pouvoir rajouter du matériel sur le site afin de ne pas devoir passer par créateur du site.
+4. (R) En tant que responsable de l'ASBL je souhaite pouvoir modifier le nombre d'exemplaire d'un matériel afin de ne pas devoir réencoder celui-ci.
+5. (NI et I) En tant qu'utilisateur je souhaite pouvoir contacter l'ASBL facilement afin de pouvoir poser d'éventuelles questions.
+6. (NI) En tant qu'utilisateur je souhaite pouvoir m'inscrire afin d'enregistrer mes choix de matériels.
+7. (R) En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des utilisateurs inscrits afin de les contacter facilement.
+8. (I) En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin d'enregistrer mes choix de matériels.
+9. (NI et I)  En tant qu'utilisateur je souhaite pouvoir effectuer une expertise de mon besoin afin d'identifier le matériel dont j'ai besoin.
+10. (NI et I) En tant qu'utilisateur je souhaite pouvoir passer une commande afin de gagner du temps. 
+11. (R) En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des commandes afin d'organiser l'agenda.
+12. (R) En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste du matériel loué(non disponible)afin de voir quel matériel est disponible.
+13. (NI et I) En tant qu'utilisateur je souhaite que mon choix de matériel soit enregistré lorsque je quitte le site afin de ne pas devoir ré encoder ma commande. 
+14. (R) En tant que responsable de l'ASBL je souhaite pouvoir modifier les utilisateurs afin de pouvoir les aider en cas de modification de données.
+15. (I)En tant qu'utilisateur inscrit je souhaite avoir accès à mes commandes passées afin de garder un historique de mes commandes.
+16. (NI et I) En tant qu'utilisateur je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
+
+
+
+
+
+
