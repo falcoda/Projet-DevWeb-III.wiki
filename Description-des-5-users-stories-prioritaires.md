@@ -1,4 +1,4 @@
-## (NI et I) En tant qu'utilisateur je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.
+### (NI et I) En tant qu'utilisateur je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.
 
 Etant donné que je me trouve sur le site de l'asbl, lorsque j'appuie sur l'onglet "acceuil" alors je suis redirigé vers la description de l'asbl.
 
