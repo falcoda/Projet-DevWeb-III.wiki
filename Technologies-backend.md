@@ -1,1 +1,2 @@
-grtgr
+Nous voulons utiliser node.js pour la partie backend car nous connaissons tous javascript et donc la prise en main de Node.js sera simplifié.
+De plus l'utilisation de Node.js  en tant que serveur web permet de traiter un gros volume de requête simultanément et de manière efficace. 
