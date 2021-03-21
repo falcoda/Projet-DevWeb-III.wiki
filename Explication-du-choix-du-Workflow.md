@@ -10,9 +10,10 @@ Nous avons décider d'utiliser la technologie "Git-flow". Ce workflow permet d'�
 
 # Démarrer avec Git-flow
 Les packages pour git-flow sont disponibles sur plusieurs systèmes d'exploitation.
-Sous Windows, il faut télécharger et installer git-flow
+Sous Windows, il faut télécharger et installer git-flow. Une fois installé, nous pouvons l'utiliser avec la commande "git flow init". 
 
-
+# Fonctionnnement : 
+Au lieu d'utiliser une branche master, git-flow utilise deux branches. Une master, qui stocke l'historique des versions officielles et la branche développement qui sert pour l'intégration pour des fonctionnalités. 
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
