@@ -8,25 +8,31 @@ Ce framework semble parfait pour notre utilisation car il est aussi très stable
 
 ## Avantages et inconvénients
 
-### React
+
+
+
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| C'est Open Source. | Tout nouveau langage pour nous |
+| Rendu rapide | Exige de se former a ce langage |
+| Centré sur JS | Peu de documentation officielle |
+| Le contenu est raférencable | Requière une connaissance approfondie |
+| Bonnes performances.| Tout le temps mis à jour.|
+| Utilisation du JSX qui permet de mixer l'HTML et le javascript | |
+| C'est un + sur le CV | |
+
+
+
+## Alternatives
+
+### VUE
+
 <details>
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| C'est Open Source. | Très peu de documentation |
-| Framework très facile à apprendre et flexible  | Exige une connaissance approfondie du modèle MVC |
-| Centré sur JS, permet d'encapsuler HTML dans JS |  Aucun membre du groupe ne l'a utilisé|
-| Utilisé par des entreprises telles que Netflix, Twitter | React utilise JSX, et aucun membre du groupe ne l'a essayé.|
-| Bonnes performances.| Tout le temps mis à jour.|
-
-</details>
-
-### Alternatives
-
-VUE
-
-<details>
-
-
+| Accessible | Évolution rapide, les ressources en ligne peuvent donc devenir obsolète |
+| Très complet, permet de faire beaucoup de choses différentes| Communauté restreinte |
+| Multitude de pluggins permettant d'ajouyter d'autres fonctionnalitées | Moins optimisé que d'autres frameworks |
 
 </details>
