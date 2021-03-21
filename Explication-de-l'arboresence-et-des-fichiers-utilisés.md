@@ -1,9 +1,9 @@
 Nous voulons utilisation une arborescence simple et pratique qui divise la partie frontend et backend.
 Dans les sous-dossier frontend et backend nous auront d'autres sous fichier avec la séparation des parties js, html, db , jpeg , ...
 
-     falc_ohm/
+    falc_ohm/
 
-	| _ app/
+	    | _ app/
 
 		| _ database/
 
