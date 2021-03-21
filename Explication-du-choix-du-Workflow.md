@@ -1,26 +1,12 @@
 
-# Choix de la technologie 
-Nous avons décider d'utiliser la technologie "Git-flow". Ce workflow permet d'éviter les conflits entre les développeurs grace a un principe très simple. Ce workflow est constitué d'une  branche master ainsi que de beaucoup de branches "features". 
+## Choix de la technologie 
+Nous avons décider d'utiliser la technologie "Github flow". Ce workflow permet d'éviter les conflits entre les développeurs grace a un principe très simple. Ce workflow est constitué d'une  branche master ainsi que de beaucoup de branches "features". Il s'agit d'une version allégée de git-flow, ce qui le rend plus facile à apprendre. 
 
-# Règles essentielles :  
+## Fonctionnnement : 
+Au lieu d'utiliser une branche master, git-flow utilise plusieurs branches. Une master, qui stocke l'historique des versions officielles et les branche de développement qui servent pour l'intégration des fonctionnalitées. 
 
-1. La branche master doit toujours rester stable 
-2. Lorsqu’on souhaite travailler sur quelque chose, on crée une branche depuis master avec un bom explicite 
-3. 
+![schéma github flow](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/github%20flow.PNG)
 
-# Démarrer avec Git-flow
-Les packages pour git-flow sont disponibles sur plusieurs systèmes d'exploitation.
-Sous Windows, il faut télécharger et installer git-flow. Une fois installé, nous pouvons l'utiliser avec la commande "git flow init". 
 
-# Fonctionnnement : 
-Au lieu d'utiliser une branche master, git-flow utilise deux branches. Une master, qui stocke l'historique des versions officielles et la branche développement qui sert pour l'intégration pour des fonctionnalités. 
 
-| Avantages  | Inconvénients |
-| ------------- | ------------- |
-| C'est Open Source. | Tout nouveau langage pour nous |
-| Rendu rapide | Exige de se former a ce langage |
-| Centré sur JS | Peu de documentation officielle |
-| Le contenu est raférencable | Requière une connaissance approfondie |
-| Bonnes performances.| Tout le temps mis à jour.|
-| Utilisation du JSX qui permet de mixer l'HTML et le javascript | |
-| C'est un + sur le CV | |
+[Documentation Git-Flow ](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/github-flow)
