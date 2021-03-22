@@ -13,3 +13,5 @@ Choix de la technologie frontend :
 * https://easypartner.fr/blog/que-choisir-entre-react-ou-angular/
 * https://www.acseo.fr/6-raisons-daimer-reactjs
 
+Bootstrap : 
+* https://tutowebdesign.com/gerer-les-alignements-avec-bootstrap-4.php
