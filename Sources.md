@@ -15,3 +15,8 @@ Choix de la technologie frontend :
 
 Bootstrap : 
 * https://tutowebdesign.com/gerer-les-alignements-avec-bootstrap-4.php
+
+Page matériels : 
+*https://www.w3schools.com/howto/howto_css_flip_card.asp
+*https://www.youtube.com/results?search_query=html+css+flip+card
+*https://3dtransforms.desandro.com/card-flip
