@@ -29,3 +29,11 @@ Page contact :
 * https://www.mysqltutorial.org/mysql-nodejs/insert/
 * https://community.ovh.com/t/envoi-demails-via-nodemailer/39792
 * https://docs.ovh.com/fr/emails/mail-mutualise-guide-configuration-dun-e-mail-mutualise-ovh-sur-linterface-de-gmail/#:~:text=Configurer%20son%20adresse%20e%2Dmail,ligne%20de%20Gmail%20%7C%20Documentation%20OVH&text=Bienvenue%20chez%20OVHcloud%20!&text=Serveurs%20RiseH%C3%A9bergement%20de%20sites,s%27adaptant%20aux%20besoins%20m%C3%A9tier
+
+Choix backend : 
+* https://medium.com/@varshney.shivam786/node-js-vs-php-for-backend-4078a3f65741
+* https://www.geeksforgeeks.org/php-vs-node-js/
+* https://easypartner.fr/blog/node-js-vs-php-qui-aura-le-trone/
+* https://esokia.com/fr/blog/nodejs-vs-php-que-devez-vous-choisir
+* https://codewithhugo.com/node-pros-and-cons/
+* https://waytolearnx.com/2019/04/difference-entre-php-et-node-js.html
