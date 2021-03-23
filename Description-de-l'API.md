@@ -27,6 +27,6 @@ Afin de documenter notre API, nous avons opté pour l'utilisation de Postman. Co
 Pour créer une documentation il faut 
 
 ## Test de l'API
-Afin de tester notre API nous utilisons également l'outil Postman, qui a l'avantage de regrouper les test et la documentation. 
+Afin de tester notre API nous utilisons également l'outil Postman, qui a l'avantage de regrouper les test et la documentation. Il permet également de sauvegarder des requêtes afin de les effectués rapidement.
 
 
