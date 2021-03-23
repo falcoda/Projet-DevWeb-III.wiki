@@ -20,3 +20,12 @@ Page matériels :
 * https://www.w3schools.com/howto/howto_css_flip_card.asp
 * https://www.youtube.com/results?search_query=html+css+flip+card
 * https://3dtransforms.desandro.com/card-flip
+
+Page contact : 
+* https://practicalprogramming.fr/nodejs-mysql
+* https://www.w3schools.com/nodejs/nodejs_mysql_insert.asp
+* https://stackoverflow.com/questions/8664486/javascript-code-to-stop-form-submission
+* https://www.youtube.com/watch?v=30VeUWxZjS8
+* https://www.mysqltutorial.org/mysql-nodejs/insert/
+* https://community.ovh.com/t/envoi-demails-via-nodemailer/39792
+* https://docs.ovh.com/fr/emails/mail-mutualise-guide-configuration-dun-e-mail-mutualise-ovh-sur-linterface-de-gmail/#:~:text=Configurer%20son%20adresse%20e%2Dmail,ligne%20de%20Gmail%20%7C%20Documentation%20OVH&text=Bienvenue%20chez%20OVHcloud%20!&text=Serveurs%20RiseH%C3%A9bergement%20de%20sites,s%27adaptant%20aux%20besoins%20m%C3%A9tier
