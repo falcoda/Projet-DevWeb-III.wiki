@@ -1,10 +1,29 @@
-Voici la liste mes Users Stories personnelles : 
+## User storie personelle
 
-* #### (NI et I) En tant qu'utilisateur je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande 
-    Lorsqu'un utilisateur inscrit ou non-inscrit se rend sur la page "materiels" cela envois une requête au serveur qui va chercher dans la DB la liste du 
-    matériels et génère du html qui sera la réponse à la requête.
+**(NI et I) En tant qu'utilisateur je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande**
+
+    Lorsqu'un utilisateur inscrit ou non-inscrit se rend sur la page "materiels" cela envois une requête au serveur qui va chercher dans la DB la liste 
+    du matériels et génère du html qui sera la réponse à la requête.
     
     Lors de la génération du HTML le src de l'image correspondant au matériel est automatiquement changé afin d'afficher la bonne image pour le bon 
     produit.
 
     Une description de chaque produit est également présente afin que l'utilisateur aie plus de détails sur celui-ci
+
+## Eléments présents 
+
+* La liste de matériels chaque matériel est accompagné d'un image ainsi que d'un petit descriptif
+
+## Fonctionnalitées
+
+* Lorsque l'utilisateur essaye de joindre la page "/materiel" cela effectue une requête GET vers le serveur.
+* Lorsque la requête arrive sur le serveur, il va ensuite chercher dans la DB la liste du matériel (nom, descriptif).
+* Le serveur renvois ensuite comme réponse cette liste au format JSON.
+* L'utilisateur récupère la réponse de sa requête (au format JSON), et génère ensuite dynamiquement le HTML.
+
+## Utilisation d'API 
+
+Afin de faire sa requête vers le serveur, l'utilisateur utilise l'API suivante
+| Description  | Endpoint | Paramètre | Méthode | Réponse |
+| ------------- | ------------- |  ------------- | ------------- | ------------- |
+| Demande de la liste du matériel au serveur | `/get-materiel` |  | GET| revois la liste du matériel au format JSON |
