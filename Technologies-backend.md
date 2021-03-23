@@ -12,13 +12,13 @@ Technologie fiable car utilisé par des géants du web actuel : Netflix, Trello,
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| C'est Open Source. | Tout nouveau langage pour nous |
-| Rendu rapide | Exige de se former a ce langage |
-| Centré sur JS | Peu de documentation officielle |
-| Le contenu est raférencable | Requière une connaissance approfondie |
-| Bonnes performances.| Tout le temps mis à jour.|
-| Utilisation du JSX qui permet de mixer l'HTML et le javascript | |
-| C'est un + sur le CV | |
+| Fullstack JavaScript | Asynchrone => rend difficile la maintenance du code|
+| Des performances optimales | Réduit les performances lors de la gestion de tâches informatiques lourdes |
+| Grande communautée | API instable |
+| Gestionnaire de packages npm | Peu de documentation officielle |
+| Beaucoup d'outils pour le développement| |
+| Très proche du JS | |
+| Permet le multi plateforme | |
 
 
 
@@ -30,8 +30,8 @@ Technologie fiable car utilisé par des géants du web actuel : Netflix, Trello,
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| Accessible | Évolution rapide, les ressources en ligne peuvent donc devenir obsolète |
-| Très complet, permet de faire beaucoup de choses différentes| Communauté restreinte |
-| Multitude de pluggins permettant d'ajouyter d'autres fonctionnalitées | Moins optimisé que d'autres frameworks |
+| Synchrone et asynchrone avec des api | A besoin d'un serveur web |
+| Très simple a utiliser avec des DB de type relationelle| Peut envoyer moins de requètes par secondes que Node js |
+| Peut écrire du PHP dans une page HTML | Besoin de se former dans ce language |
 
 </details>
