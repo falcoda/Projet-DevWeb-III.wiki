@@ -44,3 +44,7 @@ Base de données :
 * https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr
 * https://www.developpez.net/forums/d9585/bases-donnees/mysql/administration/avantages-mysql/
 * https://php.developpez.com/actu/4161/Avantages-et-inconvenients-de-PHPplusMySQL-contre-AccessplusSQLServer/
+* https://leblogducodeur.fr/pourquoi-utiliser-mongodb/#:~:text=Le%20gros%20avantage%20de%20MongoDB,qui%20g%C3%A8rent%20beaucoup%20de%20donn%C3%A9es.
+* https://fr.wikipedia.org/wiki/MySQL
+* https://fr.wikipedia.org/wiki/PostgreSQL
+* https://fr.wikipedia.org/wiki/MongoDB
