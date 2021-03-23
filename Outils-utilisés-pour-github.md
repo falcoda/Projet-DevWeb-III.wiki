@@ -9,3 +9,4 @@ J'ai décider d'utiliser git Bash pour windows. J'ai choisi cette options pour p
 Personnellement, pour effectuer mes commits sur le github j'utilise l'outil github desktop car je le trouve très pratique à utiliser mais également parce c'est l'outil que j'utilisais au premier quadrimestre pour le cours de python.
 
 ## Maxime
+J'utilise github desktop pour faire mes commits concernant ce projet car ayant fait le projet du premier quadrimestre avec François, j'ai pu constater la facilité d'utilisation de cet outil et j'ai pris l'habitude d'utiliser celui-ci avec François. 
