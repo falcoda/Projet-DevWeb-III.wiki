@@ -1,5 +1,6 @@
-Nous voulons utilisation une arborescence simple et pratique qui divise la partie frontend et backend.
-Dans les sous-dossier frontend et backend nous auront d'autres sous fichier avec la séparation des parties js, html, db , jpeg , ...
+Nous voulons utilisation une arborescence simple et pratique.
+Tout d'abord nous avons le dossier "app" qui contient tout notre site web. Ensuite nous avons différents sous-dossiers. Un pour la base de donnée, un autre nommé "public" contenant tout le css, le js ainsi que les images de notre site. Pour finir nous avons un dossier "views" qui contient lui même un dossier "page" contantant les pages html de notre site au format .ejs .
+Pour ce qui est des fichiers restants, "serveur.js" permet de démarrer notre serveur Node js,package.json et package-lock.json permettent de voir les modules installés sur notre serveur web ainsi que leurs versions. 
 
     falc_ohm/
 
@@ -16,7 +17,7 @@ Dans les sous-dossier frontend et backend nous auront d'autres sous fichier avec
 				| _ image.png
                                 | _ image.png
                                 | _ image.png
-                        | _ js/
+                    | _ js/
 				| _ index.js
 		| _ views/
 
@@ -26,7 +27,7 @@ Dans les sous-dossier frontend et backend nous auront d'autres sous fichier avec
 				| _ devis.ejs
 				| _ accueil.ejs
                                 | _ materiels.ejs
-                        | _ node_modules/
+                    | _ node_modules/
 
 	        | _ server.js
                 | _ package.json
