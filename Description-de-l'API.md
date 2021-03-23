@@ -4,6 +4,8 @@ Express JS est un Framework basé sur NodeJS, c'est le principal framework pour 
 
 Liste des API mises en place. (Cette liste va être mise à jour au fur et à mesure )
 
+## Requètes
+
 | Description  | Endpoint | Paramètre | Méthode | Réponse |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
 | Retourne l'HTML de la page acceuil | `/` |  | GET | HTML de la page |
@@ -11,4 +13,20 @@ Liste des API mises en place. (Cette liste va être mise à jour au fur et à me
 | Retourne l'HTML de la page matériel | `/matériel` |  | GET | HTML de la page |
 | Retourne l'HTML de la page connexion | `/connexion` |  | GET | HTML de la page |
 | Retourne l'HTML de la page devis | `/devis` |  | GET | HTML de la page |
-| Envoie un mail et sauvegarde dans la DB | `/sendmail` |  | POST | HTML de la page |
+| Envoie un mail et sauvegarde dans la DB | `/send-mail` |  | POST | renvoie 'succes' ou 'error' en cas d'erreur |
+
+## Règles de nommages 
+
+Nous allons utiliser différentes règles de nommages en fonction du type de requète 
+* kebab-case pour les URLs.
+* camelCase pour les paramètres en “query string” et pour les “fields” des ressources.
+
+## Documentation de l'API
+
+Afin de documenter notre API, nous avons opté pour l'utilisation de Postman. Contrairement a Apiary, il est plus accessible financièrement. 
+Pour créer une documentation il faut 
+
+## Test de l'API
+Afin de tester notre API nous utilisons également l'outil Postman, qui a l'avantage de regrouper les test et la documentation. 
+
+
