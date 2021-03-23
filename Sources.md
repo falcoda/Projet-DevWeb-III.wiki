@@ -37,3 +37,10 @@ Choix backend :
 * https://esokia.com/fr/blog/nodejs-vs-php-que-devez-vous-choisir
 * https://codewithhugo.com/node-pros-and-cons/
 * https://waytolearnx.com/2019/04/difference-entre-php-et-node-js.html
+
+Base de données : 
+* http://igm.univ-mlv.fr/~dr/XPOSE2000/FcollinMySQL/mySQLindex_fichiers/presentation.htm
+* https://3wa.fr/technologies/outils/mysql/apprendre-mysql/#:~:text=Les%20avantages%20de%20MySQL%20sont,le%20langage%20de%20programmation%20%C3%A9galement
+* https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr
+* https://www.developpez.net/forums/d9585/bases-donnees/mysql/administration/avantages-mysql/
+* https://php.developpez.com/actu/4161/Avantages-et-inconvenients-de-PHPplusMySQL-contre-AccessplusSQLServer/
