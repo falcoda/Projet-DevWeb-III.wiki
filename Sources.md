@@ -29,7 +29,8 @@ Page contact :
 * https://www.mysqltutorial.org/mysql-nodejs/insert/
 * https://community.ovh.com/t/envoi-demails-via-nodemailer/39792
 * https://docs.ovh.com/fr/emails/mail-mutualise-guide-configuration-dun-e-mail-mutualise-ovh-sur-linterface-de-gmail/#:~:text=Configurer%20son%20adresse%20e%2Dmail,ligne%20de%20Gmail%20%7C%20Documentation%20OVH&text=Bienvenue%20chez%20OVHcloud%20!&text=Serveurs%20RiseH%C3%A9bergement%20de%20sites,s%27adaptant%20aux%20besoins%20m%C3%A9tier
-
+* https://www.npmjs.com/package/cors
+* https://stackoverflow.com/questions/46155/how-to-validate-an-email-address-in-javascript
 Choix backend : 
 * https://medium.com/@varshney.shivam786/node-js-vs-php-for-backend-4078a3f65741
 * https://www.geeksforgeeks.org/php-vs-node-js/
@@ -48,3 +49,8 @@ Base de données :
 * https://fr.wikipedia.org/wiki/MySQL
 * https://fr.wikipedia.org/wiki/PostgreSQL
 * https://fr.wikipedia.org/wiki/MongoDB
+
+Explication API : 
+* https://guide-api-rest.marmicode.fr/conventions-et-bonnes-pratiques/nommage
+* https://fr.wikipedia.org/wiki/Express.js
+* https://www.mayasquad.com/glossaire/endpoint/#:~:text=Un%20Endpoint%20est%20ce%20qu,serveur%20ou%20d%27un%20service
