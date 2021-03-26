@@ -15,14 +15,14 @@ A priori la génération de la simulation se fera avec "svg" et sera dynamique e
 ## Fonctionnalités
 
 L'utilisateur pourra choisir via des paramètres avant la génération de la simulation 2D: 
--la taille de la salle
--Le nombre de personnes attendues 
--Une disposition automatique 
--Le choix des baffles et des lumière qu'il veut (ssi il veut choisir les choisir sinon cela sera générer automatiquement)
--La partie logistique derrière sera choisie automatiquement par des calculs d'expert en fonction du matériel choisi
-- Si la simulation ne convient pas l'utilisateur pourra resimuler en changeant les paramètres (soit la page sera regénérée totalement soit les modifications seront faites dynamiquement)
-- Après la simulation l'utilisateur aura le choix de enregistrer sa simulation, envoyer un mail à notre équipe avec la simulation ou encore supprimer sa simulation.
-(- la simulation sera peut etre enregistrée automatiquement si l'utilisateur est connecté à son compte)
+* la taille de la salle
+* Le nombre de personnes attendues 
+* Une disposition automatique 
+* Le choix des baffles et des lumière qu'il veut (ssi il veut choisir les choisir sinon cela sera générer automatiquement)
+* La partie logistique derrière sera choisie automatiquement par des calculs d'expert en fonction du matériel choisi
+* Si la simulation ne convient pas l'utilisateur pourra resimuler en changeant les paramètres (soit la page sera regénérée totalement soit les modifications seront faites dynamiquement)
+* Après la simulation l'utilisateur aura le choix de enregistrer sa simulation, envoyer un mail à notre équipe avec la simulation ou encore supprimer sa simulation.
+* (- la simulation sera peut etre enregistrée automatiquement si l'utilisateur est connecté à son compte)
 
 
 
