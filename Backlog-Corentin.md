@@ -36,7 +36,7 @@ Je veux également pouvoir leur envoyer un email facilement à partir du site en
       Les données envoyées sont : Le nom, prénom, l'adresse mail, message
 * Les données sont envoyer par mail à l'ASBL
 
-      Les données sont envoyé par mail avec la librairie 
+      Les données sont envoyé par mail avec la librairie nodemailer
       Les données envoyées sont : Le nom, prénom, l'adresse mail, message
 * Les données sont vérifiées (Mail, nom, message valide)
 
