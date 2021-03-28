@@ -59,3 +59,8 @@ Afin d'envoyer les données au serveur, l'utilisation de notre API est requise.
 | Description  | Endpoint | Paramètre | Méthode | Réponse |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
 | Envoie un mail et sauvegarde dans la DB | `/send-mail` | mail, nom, prénom, message | POST | renvoie 'succes' ou 'error' en cas d'erreur |
+
+
+## Maquette 
+
+[Maquette page contact](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/Maquette%20Contact.pdf)
