@@ -12,12 +12,12 @@
 
 ## Eléments présents 
 
-* La liste de matériels chaque matériel est accompagné d'un image ainsi que d'un petit descriptif
+* La liste de matériels, chaque élément est accompagné d'un image ainsi que d'un petit descriptif.
 
 ## Fonctionnalitées
 
 * Lorsque l'utilisateur essaye de joindre la page "/materiel" cela effectue une requête GET vers le serveur.
-* Lorsque la requête arrive sur le serveur, il va ensuite chercher dans la DB la liste du matériel (nom, descriptif).
+* Lorsque la requête arrive au serveur, il va ensuite chercher dans la DB la liste du matériel (nom, descriptif).
 * Le serveur renvois ensuite comme réponse cette liste au format JSON.
 * L'utilisateur récupère la réponse de sa requête (au format JSON), et génère ensuite dynamiquement le HTML.
 
