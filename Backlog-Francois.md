@@ -27,3 +27,7 @@ Afin de faire sa requête vers le serveur, l'utilisateur utilise l'API suivante
 | Description  | Endpoint | Paramètre | Méthode | Réponse |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
 | Demande de la liste du matériel au serveur | `/get-materiel` |  | GET| revois la liste du matériel au format JSON |
+
+## Maquette 
+
+[Maquette page contact](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/Maquette%20Contact.pdf)
