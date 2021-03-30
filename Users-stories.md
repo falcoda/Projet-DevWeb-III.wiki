@@ -49,7 +49,7 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 # Toutes les users stories : 
 
 1. (NI et I) En tant qu'utilisateur je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.
-2. (NI et I) En tant qu'utilisateur je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande.(informer??)
+2. (NI et I) En tant qu'utilisateur je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande.
 3. (R) En tant que responsable de l'ASBL je souhaite pouvoir rajouter du matériel sur le site afin de ne pas devoir passer par créateur du site.
 4. (R) En tant que responsable de l'ASBL je souhaite pouvoir modifier le nombre d'exemplaire d'un matériel afin de ne pas devoir réencoder celui-ci.
 5. (NI et I) En tant qu'utilisateur je souhaite pouvoir contacter l'ASBL facilement afin de pouvoir poser d'éventuelles questions.
