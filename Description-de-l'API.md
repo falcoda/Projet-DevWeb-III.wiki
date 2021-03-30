@@ -10,10 +10,12 @@ Liste des API mises en place. (Cette liste va être mise à jour au fur et à me
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
 | Retourne l'HTML de la page acceuil | `/` |  | GET | HTML de la page |
 | Retourne l'HTML de la page contact | `/contact` |  | GET | HTML de la page |
-| Retourne l'HTML de la page matériel | `/materiel` |  | GET | HTML de la page ainsi qu'un JSON avec tout le matériels de l'ASBL |
-| Retourne l'HTML de la page connexion | `/connexion` |  | GET | HTML de la page |
+| Retourne l'HTML de la page matériel | `/matériel` |  | GET | HTML de la page |
+| Retourne l'HTML de la page connexion | `/authentification` |  | GET | HTML de la page |
 | Retourne l'HTML de la page devis | `/devis` |  | GET | HTML de la page |
-| Envoie un mail et sauvegarde dans la DB | `/send-mail` |  | POST | renvoie 'succes' ou 'error' en cas d'erreur |
+| Envoie un mail et sauvegarde dans la DB | `/send-mail` | adresse mail + nom + prénom + message | POST | renvoie 'succes' ou 'error' en cas d'erreur |
+| Demande de connexion au serveur | `/get-connexion` | adresse mail + mot de passe | GET| renvoie un réponse booléenne de si l'adresse mail et le mot de passe existent et se correspondent |
+| Demande d'inscription au serveur | `/get-inscription` | nom + prénom + numéro de téléphone +  adresse mail + mot de passe | POST| renvoie 'succes' ou 'error' en cas d'erreur |
 
 ## Règles de nommages 
 
