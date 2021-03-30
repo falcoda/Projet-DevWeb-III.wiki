@@ -8,9 +8,23 @@ Ce devis interactif a pour but principal de aider le client à créer sa disposi
 A priori la génération de la simulation se fera avec "svg" et sera dynamique en fonction des paramètres rentrer par l'utilisateur.
 
 ## Eléments présents
+Un formulaire pour choisir les paramètre de la simulation
+Bouton pour envoyer un mail à notre équipe avec la simulation en pièce jointe 
+Bouton pour resimuler avec d'autres paramètres
+Bouton pour enregirster sa simulation(si compte enregistré)
 
 
 ## Scénario de validation
+* L'utilisateur a encoder toutes les donnes aux bons format => Génération de la simulation sur base des choix
+* L'utilisateur s'est trompé sur l'un des paramètre => Affiche l'erreur et attend une correction avant de simuler
+* L'utilisateur décide de changer de paramètre après une simulation => La simulation se refait sur base des nouveaux paramètres
+* L'utilisateur est séduit par la disposition et veut envoyer un mail avec le devis => Un bouton est disponible pour cela en dessous de la simulation
+* L'utilisateur souhaite sauvegarder la simulation => il peut la sauvegarder au format adéquat
+* L'utilisateur veut discuter par rapport à la disposition avec nos experts ou faire des modifications=> Possibilité d'envoyer un mail avec la simulation générée
+* L'utilisateur décide de ne pas prendre de lightshow => possibilité de ne pas choisir de lightshow
+* L'utilisateur décide de ne pas prendre de baffle => possibilité de ne pas choisir de baffle
+* L'utilisateur veut une description plus détaillée du matériel proposé => possibilité de glissé sur le matériel afin d"avoir une description détaillée et une image du matériel.
+
 
 ## Fonctionnalités
 
