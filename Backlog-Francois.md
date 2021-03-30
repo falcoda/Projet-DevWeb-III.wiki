@@ -36,7 +36,7 @@
 Afin de faire sa requête vers le serveur, l'utilisateur utilise l'API suivante
 | Description  | Endpoint | Paramètre | Méthode | Réponse |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
-| Demande de la liste du matériel au serveur | `/materiel` |  | GET| revois la liste du matériel au format JSON |
+| Demande de la liste du matériel au serveur | `/materiels` |  | GET| revois la liste du matériel au format JSON |
 
 ## Maquette 
 
