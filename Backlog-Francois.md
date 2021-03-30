@@ -8,13 +8,18 @@
     Lors de la génération du HTML le src de l'image correspondant au matériel est automatiquement changé afin d'afficher la bonne image pour le bon 
     produit.
 
-    Une description de chaque produit est également présente afin que l'utilisateur aie plus de détails sur celui-ci
+    Une description de chaque produit est également présente afin que l'utilisateur aie plus de détails sur celui-ci.
+
+    De plus, une liste déroulante est présente afin d'ajouter des filtres sur la liste de matériels.
 
 ## Eléments présents 
 
 * La liste de matériels, chaque élément est accompagné d'un image ainsi que d'un petit descriptif.
+* Une liste déroulante permet de choisir si on désire afficher tout les produits ou si l'on désire ajouter un filtre afin d'afficher qu'un type de 
+  matériel.
 
 ## Fonctionnalitées
+
 
 * Lorsque l'utilisateur essaye de joindre la page "/materiel" cela effectue une requête GET vers le serveur.
 * Lorsque la requête arrive au serveur, il va ensuite chercher dans la DB la liste du matériel (nom, descriptif).
