@@ -13,7 +13,7 @@ Liste des API mises en place. (Cette liste va être mise à jour au fur et à me
 | Retourne l'HTML de la page matériel | `/materiels` |  | GET | HTML de la page ainsi qu'un JSON avec tout le matériels de l'ASBL |
 | Retourne l'HTML de la page authentification | `/authentification` |  | GET | HTML de la page |
 | Retourne l'HTML de la page devis | `/devis` |  | GET | HTML de la page |
-| Envoie un mail et sauvegarde dans la DB | `/send_mail` | adresse mail + nom + prénom + message | POST | renvoie 'succes' ou 'error' en cas d'erreur |
+| Envoie un mail et sauvegarde dans la DB | `/mail` | adresse mail + nom + prénom + message | POST | renvoie 'succes' ou 'error' en cas d'erreur |
 | Demande de connexion au serveur | `/connexion` | adresse mail + mot de passe | GET| renvoie un réponse booléenne de si l'adresse mail et le mot de passe existent et se correspondent |
 | Demande d'inscription au serveur | `/inscription` | nom + prénom + numéro de téléphone +  adresse mail + mot de passe | POST| renvoie 'succes' ou 'error' en cas d'erreur |
 
