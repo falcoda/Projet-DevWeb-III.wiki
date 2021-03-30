@@ -54,3 +54,7 @@ Explication API :
 * https://guide-api-rest.marmicode.fr/conventions-et-bonnes-pratiques/nommage
 * https://fr.wikipedia.org/wiki/Express.js
 * https://www.mayasquad.com/glossaire/endpoint/#:~:text=Un%20Endpoint%20est%20ce%20qu,serveur%20ou%20d%27un%20service
+
+Guide de bonnes pratique : 
+* https://ericreboisson.developpez.com/tutoriel/gestion/projet/bonnes/pratiques/
+
