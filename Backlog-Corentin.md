@@ -58,7 +58,7 @@ Je veux également pouvoir leur envoyer un email facilement à partir du site en
 Afin d'envoyer les données au serveur, l'utilisation de notre API est requise.
 | Description  | Endpoint | Paramètre | Méthode | Réponse |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
-| Envoie un mail et sauvegarde dans la DB | `/send-mail` | mail, nom, prénom, message | POST | renvoie 'succes' ou 'error' en cas d'erreur |
+| Envoie un mail et sauvegarde dans la DB | `/send_mail` | mail, nom, prénom, message | POST | renvoie 'succes' ou 'error' en cas d'erreur |
 
 
 ## Maquette 
