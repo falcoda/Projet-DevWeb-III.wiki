@@ -20,7 +20,7 @@ Liste des API mises en place. (Cette liste va être mise à jour au fur et à me
 ## Règles de nommages 
 
 Nous allons utiliser différentes règles de nommages en fonction du type de requète 
-* kebab-case pour les URLs.
+* kebab-case/snake_case pour les URLs.
 * camelCase pour les paramètres en “query string” et pour les “fields” des ressources.
 
 ## Documentation de l'API
