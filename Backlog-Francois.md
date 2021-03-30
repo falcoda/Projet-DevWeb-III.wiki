@@ -20,11 +20,11 @@
 
 ## Fonctionnalitées
 
-
-* Lorsque l'utilisateur essaye de joindre la page "/materiel" cela effectue une requête GET vers le serveur.
-* Lorsque la requête arrive au serveur, il va ensuite chercher dans la DB la liste du matériel (nom, descriptif).
-* Le serveur renvois ensuite comme réponse cette liste au format JSON.
-* L'utilisateur récupère la réponse de sa requête (au format JSON), et génère ensuite dynamiquement le HTML.
+* Réception de la liste de matériel
+    Lorsque l'utilisateur essaye de joindre la page "/materiel" cela effectue une requête GET vers le serveur.
+    Lorsque la requête arrive au serveur, il va ensuite chercher dans la DB la liste du matériel (nom, descriptif).
+    Le serveur renvois ensuite comme réponse cette liste au format JSON.
+    L'utilisateur récupère la réponse de sa requête (au format JSON), et génère ensuite dynamiquement le HTML.
 
 ## Utilisation d'API 
 
