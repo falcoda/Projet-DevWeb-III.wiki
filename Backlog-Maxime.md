@@ -24,4 +24,4 @@ Quand nous allons sur le site en tant qu'utilisateur inscrit je pourrai me conne
 Afin de faire sa requête vers le serveur, l'utilisateur utilise l'API suivante
 | Description  | Endpoint | Paramètre | Méthode | Réponse |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
-| Demande de connexion au serveur | `/get_connexion` | adresse mail + mot de passe | GET| renvoie un réponse booléenne de si l'adresse mail et le mot de passe existent et se correspondent |
+| Demande de connexion au serveur | `/connexion` | adresse mail + mot de passe | GET| renvoie un réponse booléenne de si l'adresse mail et le mot de passe existent et se correspondent |
