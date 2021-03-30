@@ -22,14 +22,19 @@
 
 * **Réception de la liste de matériel**
 
-    Lorsque l'utilisateur essaye de joindre la page "/materiel" cela effectue une requête GET vers le serveur.
-    Lorsque la requête arrive au serveur, il va ensuite chercher dans la DB la liste du matériel (nom, descriptif).
-    Le serveur renvois ensuite comme réponse cette liste au format JSON.
-    L'utilisateur récupère la réponse de sa requête (au format JSON).
+    Lorsque l'utilisateur essaye de joindre la page "/materiel" cela effectue une requête GET vers le serveur.  
+    Lorsque la requête arrive au serveur, il va ensuite chercher dans la DB la liste du matériel (nom, descriptif).  
+    Le serveur renvois ensuite comme réponse cette liste au format JSON.  
+    L'utilisateur récupère la réponse de sa requête (au format JSON).  
 
 * **Affichage de la liste de matériel**
 
+    Le JSON retourné permet la génération dynamique de la page HTML.
 
+* **Ajout de la liste déroulante pour le tri**
+
+    Une liste déroulante est également ajoutée permettant la sélection d'un type de matériel.  
+    Lorsque l'utilisateur sélectionne un type, cela va regénérer la liste en prenant comme paramètre le type de matériel sélectionné.  
 
 ## Utilisation d'API 
 
