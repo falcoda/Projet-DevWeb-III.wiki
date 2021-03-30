@@ -1,4 +1,4 @@
-# Voici la liste des user story's que j'ai fais :
+# voici l'user story en cours
 
 * (NI et I) En tant qu'utilisateur je souhaite pouvoir effectuer une expertise de mon besoin afin d'identifier le matériel dont j'ai besoin
 
