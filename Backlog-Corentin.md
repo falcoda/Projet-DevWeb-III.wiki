@@ -51,7 +51,8 @@ Je veux également pouvoir leur envoyer un email facilement à partir du site en
        Instagram : https://www.instagram.com/falcohm6tm/?hl=fr
 * En cas d'erreur, il ne faut pas réencoder  toutes les données
 
-       Si une erreur est présente sur un des champs, un message rouge se met à coté de celui-ci. Les autres champs ne sont pas effacés. 
+       Si une erreur est présente sur un des champs, un message rouge se met à coté de celui-ci. 
+       Les autres champs ne sont pas effacés. 
 
 ## Utilisation d'API 
 
