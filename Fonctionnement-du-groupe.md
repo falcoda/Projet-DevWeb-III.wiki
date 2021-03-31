@@ -43,3 +43,9 @@ Nous effectuons des réunions régulièrement afin de faire le point sur le proj
 
 Nous avons tous eu la semaine internationnale au même moment, ce qui nous a mis en retard. Nous avons un peu de mal à trouver notre rythme, ce qui nous causes quelques désagraments. 
 Nous sommes également ensemble pour les autres projets, ce qui implique que nous avons difficile a avancer rapidement sur tous les projets
+
+# LINTER 
+
+-tab
+-double quotes
+-inclus react
