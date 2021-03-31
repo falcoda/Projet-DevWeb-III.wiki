@@ -46,6 +46,6 @@ Nous sommes également ensemble pour les autres projets, ce qui implique que nou
 
 # LINTER 
 
--tab
--double quotes
--inclus react
+- tab
+- double quotes
+- inclus react
