@@ -58,3 +58,8 @@ Explication API :
 Guide de bonnes pratique : 
 * https://ericreboisson.developpez.com/tutoriel/gestion/projet/bonnes/pratiques/
 
+Mise en place du linter : 
+* https://www.youtube.com/watch?v=3CHRRSSLeJg
+* https://www.jetbrains.com/help/webstorm/eslint.html#ws_js_eslint_verify_code
+* https://www.jetbrains.com/help/webstorm/jshint.html
+* https://www.npmjs.com/package/eslint-plugin-react
