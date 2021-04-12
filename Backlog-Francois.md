@@ -10,13 +10,11 @@
 
     Une description de chaque produit est également présente afin que l'utilisateur aie plus de détails sur celui-ci.
 
-    De plus, une liste déroulante est présente afin d'ajouter des filtres sur la liste de matériels.
 
 ## Eléments présents 
 
 * La liste de matériels, chaque élément est accompagné d'un image ainsi que d'un petit descriptif.
-* Une liste déroulante permet de choisir si on désire afficher tout les produits ou si l'on désire ajouter un filtre afin d'afficher qu'un type de 
-  matériel.
+
 
 ## Fonctionnalitées
 
@@ -30,11 +28,6 @@
 * **Affichage de la liste de matériel**
 
     Le JSON retourné permet la génération dynamique de la page HTML.
-
-* **Ajout de la liste déroulante pour le tri**
-
-    Une liste déroulante est également ajoutée permettant la sélection d'un type de matériel.  
-    Lorsque l'utilisateur sélectionne un type, cela va regénérer la liste en prenant comme paramètre le type de matériel sélectionné.  
 
 ## Utilisation d'API 
 
