@@ -64,6 +64,7 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 14. (R) En tant que responsable de l'ASBL je souhaite pouvoir modifier les utilisateurs afin de pouvoir les aider en cas de modification de données.
 15. (I)En tant qu'utilisateur inscrit je souhaite avoir accès à mes commandes passées afin de garder un historique de mes commandes.
 16. (NI et I) En tant qu'utilisateur je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
+17. (NI et I) En tant qu'utilisateur je souhaite pouvoir trier la liste de matériel en fonction de leurs catégories.
 
 
 
