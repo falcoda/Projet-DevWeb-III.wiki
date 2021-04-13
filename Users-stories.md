@@ -65,6 +65,7 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 15. (I)En tant qu'utilisateur inscrit je souhaite avoir accès à mes commandes passées afin de garder un historique de mes commandes.
 16. (NI et I) En tant qu'utilisateur je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
 17. (NI et I) En tant qu'utilisateur je souhaite pouvoir trier la liste de matériel en fonction de leurs catégories.
+18. (I et R) En tant qu'utilisateur je souhaite garder la connexion à mon compte avec un cookie lorsque je change de page sur le site ou lorsque je ferme et réouvre mon navigateur internet.
 
 
 
