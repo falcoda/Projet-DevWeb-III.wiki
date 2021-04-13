@@ -106,17 +106,13 @@ Si l'on change de page ou si l'on ferme et réouvre le navigateur/onglet lorsque
           - Objet string contenant le nom du cookie. (name)
           - Objet string contenant la valeur du cookie ou 'null' si le cookie n'existe pas. (returns)
 
-## Captures 
+## Maquette 
 
 Lorsqu'on a un cookie chargé :
 
-![Capture quand le cookie est chargé (1)](https://zupimages.net/up/21/15/n63i.png)
-
-![Capture quand le cookie est chargé (2)](https://zupimages.net/up/21/15/sw61.png)
+![Capture quand le cookie est chargé (1)](https://zupimages.net/up/21/15/djct.png)
 
 Lorsqu'on a pas de cookie chargé :
 
-![Capture quand le cookie est chargé (1)](https://zupimages.net/up/21/15/62wf.png)
-
-![Capture quand le cookie est chargé (2)](https://zupimages.net/up/21/15/ncft.png)
+![Capture quand le cookie est chargé (1)](https://zupimages.net/up/21/15/iem4.png)
 
