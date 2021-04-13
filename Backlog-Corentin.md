@@ -57,39 +57,66 @@ Afin d'envoyer les données au serveur, l'utilisation de notre API est requise.
 [Scénarios](https://trello.com/c/KuMe4zmA/35-5ni-et-i-contact-de-lasbl)
 
 ## User storie personelle 2
-** (NI et I) 8. En tant qu'utilisateur non inscrit je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
 
-Etant donné que je suis un potentiel futur client, quand je me rend sur l'onglet contact alors je suis redirigé sur une page me permettant de contacter l'asbl où s'y trouvera le facebook, l'instagram, l'adresse mail de l'asbl. 
-Je veux également pouvoir voir la localisation de l'asbl sur une carte.
+**18. (I et R) En tant qu'utilisateur je souhaite garder la connexion à mon compte avec un cookie lorsque je change de page sur le site ou lorsque je ferme et réouvre mon navigateur internet.**
 
-## Eléments présents 
-
-* Les liens des différents réseaux sociaux de l'ASBL
-
-       Facebook : https://www.facebook.com/Falcohm6TM
-       Instagram : https://www.instagram.com/falcohm6tm/?hl=fr
-       
-* Un numéro de téléphone
-
-       Téléphone : 0471040755
-
-* Une carte indicant la localisation de l'ASBL
-
-       4 rue des croix du feu 1473 glabais
-
-## Fonctionnalitées
-
-* Les liens des réseaux sociaux redirige directement vers ceux-ci
-
-       Facebook : https://www.facebook.com/Falcohm6TM
-       Instagram : https://www.instagram.com/falcohm6tm/?hl=fr
-
-* La carte permet de zoomer et dézoomer sur l'adresse de l'ASBL
+Si l'on change de page ou si l'on ferme et réouvre le navigateur/onglet lorsque l'on se connecte à son compte cela nous déconnecte de celui-ci donc nous avons besoin de mettre en place un cookie pour que le navigateur retienne qu'il doit rester sur ce compte. Grâce à cela nous pourrons naviguer sur les pages tout en restant connecté.
 
 
-## Maquette 
+## Prérequis
 
-[Maquette page contact](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/Maquette%20Contact.pdf)
+* Pouvoir s'inscrire en tant qu'utilisateur.
+* Pouvoir se connecter à son compte.
 
-## Scénarios : 
-[Scénarios](https://trello.com/c/KuMe4zmA/35-5ni-et-i-contact-de-lasbl)
+## Emplacement de la fonctionnalité
+
+* Sur la page d'authentification lorsqu'on s'inscrit
+
+       Cela crée et change le cookie dès que l'on appuie sur le bouton d'inscription.
+
+* Sur la page d'authentification lorsqu'on se connecte
+
+       Cela crée et change le cookie dès que l'on appuie sur le bouton de connexion.
+
+* Lors de l'ouverture d'une page
+
+       Le cookie est chargé dès que l'on ouvre une page du site.
+
+* Lors d'un changement de page
+
+       Le cookie est chargé dès que l'on clique sur un lien vers une autre page du site.
+
+## Fonctionnalités
+
+* Création du cookie
+
+      Le cookie est créé via la fonction SetCookie présente dans authentification.js lors de l'inscription et la connexion (donc seulement via la page d'authentification).
+      La fonction SetCookie contient les paramètres suivants:
+          - Objet string contenant le nom du cookie. (name)
+          - Objet string contenant la valeur du cookie. (value)
+          - Objet de date contenant les données d'expiration du cookie. Si omis ou nul, expire le cookie à la fin de la session en cours. (expires)
+          - Objet string indiquant le chemin pour lequel le cookie est valide. S'il est omis ou nul, utilise le chemin du document appelant. (path)
+          - Objet string indiquant le domaine pour lequel le cookie est valide. S'il est omis ou nul, utilise le domaine du document appelant. (domain)
+          - Valeur booléenne (vrai / faux) indiquant si la transmission du cookie nécessite un canal sécurisé (HTTPS). (secure)
+
+* Chargement du cookie
+
+      Le cookie est chargé via la fonction GetCookie présente dans cookie.js qui est appelé dans chaque page du site.
+      La fonction GetCookie contient les paramètres suivants:
+          - Objet string contenant le nom du cookie. (name)
+          - Objet string contenant la valeur du cookie ou 'null' si le cookie n'existe pas. (returns)
+
+## Captures 
+
+Lorsqu'on a un cookie chargé :
+
+![Capture quand le cookie est chargé (1)](https://zupimages.net/up/21/15/n63i.png)
+
+![Capture quand le cookie est chargé (2)](https://zupimages.net/up/21/15/sw61.png)
+
+Lorsqu'on a pas de cookie chargé :
+
+![Capture quand le cookie est chargé (1)](https://zupimages.net/up/21/15/62wf.png)
+
+![Capture quand le cookie est chargé (2)](https://zupimages.net/up/21/15/ncft.png)
+
