@@ -49,7 +49,7 @@ Afin de faire sa requête vers le serveur, l'utilisateur utilise l'API suivante
 
 ## Eléments présents 
 
-* Une description de l'asbl ainsi qu'une de photo de son logo.
+* Une description de l'asbl, une image de couverture avec une animation sympa ainsi que le logo de l'absl qui lorsque l'on passe la souris au dessus effectue une inversion des couleurs.
 
 ## Fonctionnalitées
 
@@ -64,7 +64,7 @@ Afin de faire sa requête vers le serveur, l'utilisateur utilise l'API suivante
 Afin de faire sa requête vers le serveur, l'utilisateur utilise l'API suivante
 | Description  | Endpoint | Paramètre | Méthode | Réponse |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
-| Demande de la liste du matériel au serveur | `/accueil` |  | GET| revois le HTML de la page d'accueil |
+| Essaye de joindre la page "A propos" | `/accueil` |  | GET| revois le HTML de la page d'accueil |
 
 ## Maquette 
 
