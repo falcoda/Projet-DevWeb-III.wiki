@@ -44,3 +44,63 @@ L'utilisateur pourra choisir via des paramètres avant la génération de la sim
 
 
 ## Utilisation d'API
+
+## User storie personelle 2
+
+**18. (I et R) En tant qu'utilisateur je souhaite garder la connexion à mon compte avec un cookie lorsque je change de page sur le site ou lorsque je ferme et réouvre mon navigateur internet.**
+
+Si l'on change de page ou si l'on ferme et réouvre le navigateur/onglet lorsque l'on se connecte à son compte cela nous déconnecte de celui-ci donc nous avons besoin de mettre en place un cookie pour que le navigateur retienne qu'il doit rester sur ce compte. Grâce à cela nous pourrons naviguer sur les pages tout en restant connecté.
+
+
+## Prérequis
+
+* Pouvoir s'inscrire en tant qu'utilisateur.
+* Pouvoir se connecter à son compte.
+
+## Emplacement de la fonctionnalité
+
+* Sur la page d'authentification lorsqu'on s'inscrit
+
+       Cela crée et change le cookie dès que l'on appuie sur le bouton d'inscription.
+
+* Sur la page d'authentification lorsqu'on se connecte
+
+       Cela crée et change le cookie dès que l'on appuie sur le bouton de connexion.
+
+* Lors de l'ouverture d'une page
+
+       Le cookie est chargé dès que l'on ouvre une page du site.
+
+* Lors d'un changement de page
+
+       Le cookie est chargé dès que l'on clique sur un lien vers une autre page du site.
+
+## Fonctionnalités
+
+* Création du cookie
+
+      Le cookie est créé via la fonction SetCookie présente dans authentification.js lors de l'inscription et la connexion (donc seulement via la page d'authentification).
+      La fonction SetCookie contient les paramètres suivants:
+          - Objet string contenant le nom du cookie. (name)
+          - Objet string contenant la valeur du cookie. (value)
+          - Objet de date contenant les données d'expiration du cookie. Si omis ou nul, expire le cookie à la fin de la session en cours. (expires)
+          - Objet string indiquant le chemin pour lequel le cookie est valide. S'il est omis ou nul, utilise le chemin du document appelant. (path)
+          - Objet string indiquant le domaine pour lequel le cookie est valide. S'il est omis ou nul, utilise le domaine du document appelant. (domain)
+          - Valeur booléenne (vrai / faux) indiquant si la transmission du cookie nécessite un canal sécurisé (HTTPS). (secure)
+
+* Chargement du cookie
+
+      Le cookie est chargé via la fonction GetCookie présente dans cookie.js qui est appelé dans chaque page du site.
+      La fonction GetCookie contient les paramètres suivants:
+          - Objet string contenant le nom du cookie. (name)
+          - Objet string contenant la valeur du cookie ou 'null' si le cookie n'existe pas. (returns)
+
+## Maquette 
+
+Lorsqu'on a un cookie chargé :
+
+![Capture quand le cookie est chargé (1)](https://zupimages.net/up/21/15/djct.png)
+
+Lorsqu'on a pas de cookie chargé :
+
+![Capture quand le cookie est chargé (1)](https://zupimages.net/up/21/15/iem4.png)
