@@ -16,19 +16,20 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 ## Utilisateurs non inscrits
 
 1. En tant qu'utilisateur non inscrit je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande.(informer??)
-2. En tant qu'utilisateur non inscrit je souhaite pouvoir effectuer une expertise de mon besoin afin d'identifier le matériel dont j'ai besoin.
+2. En tant qu'utilisateur je souhaite pouvoir réaliser une simulation 2D pour un événement avec différents paramètres.
 3. En tant qu'utilisateur non inscrit je souhaite pouvoir m'inscrire afin d'enregistrer mes choix de matériels.
 4. En tant qu'utilisateur non inscrit je souhaite pouvoir contacter l'ASBL facilement afin de pouvoir poser d'éventuelles questions.
 5. En tant qu'utilisateur non inscrit je souhaite que mon choix de matériel soit enregistré lorsque je m'inscrit afin de ne pas devoir ré encoder ma commande. 
 (prioritaire?)
 6. En tant qu'utilisateur non inscrit je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.
 7. En tant qu'utilisateur non inscrit je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
+8. En tant qu'utilisateur je souhaite pouvoir demander un devis automatiser suite à la simulation.
 
 
 ## Utilisateurs inscrits
 
 1. En tant qu'utilisateur inscrit je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande.
-2. En tant qu'utilisateur inscrit je souhaite pouvoir effectuer une expertise de mon besoin afin d'identifier le matériel dont j'ai besoin.
+2. En tant qu'utilisateur je souhaite pouvoir réaliser une simulation 2D pour un événement avec différents paramètres.
 3. En tant qu'utilisateur inscrit je souhaite pouvoir passer une commande facilement afin de gagner du temps.
 4. En tant qu'utilisateur inscrit je souhaite que mon choix de matériel soit enregistré lorsque je quitte le site afin de ne pas devoir ré encoder ma commande. 
 5. En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin d'enregistrer mes choix de matériels.
@@ -37,6 +38,7 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 8. En tant qu'utilisateur inscrit je souhaite pouvoir contacter l'ASBL facilement afin de pouvoir poser d'éventuelles questions.
 9. En tant qu'utilisateur inscrit je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.
 10. En tant qu'utilisateur inscrit je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
+11. En tant qu'utilisateur je souhaite pouvoir demander un devis automatiser suite à la simulation.
 
 ## Responsable de L'ASBL
 
@@ -55,7 +57,7 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 6. (NI) En tant qu'utilisateur je souhaite pouvoir m'inscrire afin d'enregistrer mes choix de matériels.
 7. (R) En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des utilisateurs inscrits afin de les contacter facilement.
 8. (I) En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin d'enregistrer mes choix de matériels.
-9. (NI et I)  En tant qu'utilisateur je souhaite pouvoir effectuer une expertise de mon besoin afin d'identifier le matériel dont j'ai besoin.
+9. (NI et I) En tant qu'utilisateur je souhaite pouvoir réaliser une simulation 2D pour un événement avec différents paramètres.
 10. (I) En tant qu'utilisateur inscrit je souhaite pouvoir passer une commande afin de gagner du temps. 
 11. (R) En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des commandes afin d'organiser l'agenda.
 12. (R) En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste du matériel loué(non disponible)afin de voir quel matériel est disponible.
@@ -65,6 +67,7 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 16. (NI et I) En tant qu'utilisateur je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
 17. (NI et I) En tant qu'utilisateur je souhaite pouvoir trier la liste de matériel en fonction de leurs catégories.
 18. (I et R) En tant qu'utilisateur je souhaite garder la connexion à mon compte avec un cookie lorsque je change de page sur le site ou lorsque je ferme et réouvre mon navigateur internet.
+19. (NI et I) En tant qu'utilisateur je souhaite pouvoir demander un devis automatiser suite à la simulation.
 
 
 
