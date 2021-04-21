@@ -93,4 +93,4 @@ Je veux également pouvoir voir la localisation de l'asbl sur une carte.
 [Maquette page contact](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/Maquette%20Contact.pdf)
 
 ## Scénarios : 
-[Scénarios](https://trello.com/c/KuMe4zmA/35-5ni-et-i-contact-de-lasbl)
+[Scénarios](https://trello.com/c/bkN7yyAV/29-16ni-et-i-localisation-de-lasbl)
