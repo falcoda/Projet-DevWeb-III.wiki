@@ -104,3 +104,20 @@ Lorsqu'on a un cookie chargé :
 Lorsqu'on a pas de cookie chargé :
 
 ![Capture quand le cookie est chargé (1)](https://zupimages.net/up/21/15/iem4.png)
+
+# User story personnelle 2
+
+(I) (NI) La liste de matériel pourra être trier pour afficher que certains articles.
+
+Etant donné que la liste de matériel peut être longue si on affiche tout les articles. Il sera possible de trier le matériel en fonctions de certains paramètres. Et cela facilitera le choix et l'affichage du matériel voulu pour le client. 
+Le changement de matériel dans la liste sera presque instantané, plusieurs critères seront disponible. (type de baffle, lumière, ..)
+
+# Elements présents.
+
+* Une liste de matériel exhaustive.
+* Un bouton qui permet de choisir quels paramètre pour filtrer la liste en fonction du besoin du client.
+
+
+# Fonctionnalités 
+
+* Un sélectionneur(type bouton select) pour sélectionner la catégorie que l'utilisateur veut afficher. Les articles seront afficher en fonction de la catégorie.
