@@ -105,7 +105,7 @@ Lorsqu'on a pas de cookie chargé :
 
 ![Capture quand le cookie est chargé (1)](https://zupimages.net/up/21/15/iem4.png)
 
-# User story personnelle 2
+# User story personnelle 3
 
 (I) (NI) La liste de matériel pourra être trier pour afficher que certains articles.
 
