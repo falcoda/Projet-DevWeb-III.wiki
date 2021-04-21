@@ -58,7 +58,7 @@ Afin d'envoyer les données au serveur, l'utilisation de notre API est requise.
 
 
 ## User storie personelle 2
-** (NI et I) 8. En tant qu'utilisateur non inscrit je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
+16 (NI et I) En tant qu'utilisateur non inscrit je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
 
 Etant donné que je suis un potentiel futur client, quand je me rend sur l'onglet contact alors je suis redirigé sur une page me permettant de contacter l'asbl où s'y trouvera le facebook, l'instagram, l'adresse mail de l'asbl. 
 Je veux également pouvoir voir la localisation de l'asbl sur une carte.
