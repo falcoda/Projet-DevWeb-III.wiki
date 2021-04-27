@@ -8,3 +8,15 @@ Le client paraissait enthousiaste. Les fonctionnalités présentées corresponde
 
 15/02/2021 : 
 Le client nous a contacté afin que nous rajoutons quelques détails, tel que la modification du nombre de matériel disponible.
+
+25/02/2021 : 
+Choix des fonctionnalitées à mettre en place.
+
+16/03/2021 : 
+Prise de contact avec le client afin d'obtenir une description de leurs asbl et de leurs activités
+
+23/03/2021 : 
+Première présentation du site au client.
+
+2/04/2021 : 
+Le client est content du design du site.
