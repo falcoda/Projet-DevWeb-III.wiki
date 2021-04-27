@@ -41,6 +41,8 @@ L'utilisateur pourra choisir via des paramètres avant la génération de la sim
 * Après la simulation l'utilisateur aura le choix de enregistrer sa simulation, envoyer un mail à notre équipe avec la simulation ou encore supprimer sa simulation.
 * (- la simulation sera peut etre enregistrée automatiquement si l'utilisateur est connecté à son compte)
 
+https://trello.com/c/XNDesPvI/22-9ni-et-i-expertise-simulation
+
 
 
 ## Utilisation d'API
