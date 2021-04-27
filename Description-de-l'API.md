@@ -23,6 +23,12 @@ Nous allons utiliser différentes règles de nommages en fonction du type de req
 * kebab-case/snake_case pour les URLs.
 * camelCase pour les paramètres en “query string” et pour les “fields” des ressources.
 
+Nous utilisons également ces règles : 
+
+* Pas de verbes
+* Mettre au singulier
+* Pas d'accents
+
 ## Documentation de l'API
 
 Afin de documenter notre API, nous avons opté pour l'utilisation de Postman. Contrairement a Apiary, il est plus accessible financièrement. 
