@@ -1,6 +1,6 @@
 ## User storie personelle 1
 
-**(I) En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin d'enregistrer mes choix de matériels.**
+**8. (I) En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin d'enregistrer mes choix de matériels.**
 
 Description : 
 Quand nous allons sur le site en tant qu'utilisateur inscrit je pourrai me connecter en entrant mon adresse mail et  mon mot de passe. Le client ira voir dans la base de données si l'adresse mail existe, et si elle existe, regarde si le mot de passe correspond bien avec l'adresse mail.
@@ -26,10 +26,11 @@ Afin de faire sa requête vers le serveur, l'utilisateur utilise l'API suivante
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
 | Demande de connexion au serveur | `/connexion` | adresse mail + mot de passe | GET| renvoie un réponse booléenne de si l'adresse mail et le mot de passe existent et se correspondent |
 
+https://trello.com/c/LccI6FFh/21-8i-connexion
 
 # User story personnelle 3
 
-(I) (NI) La liste de matériel pourra être trier pour afficher que certains articles.
+17. (NI et I) En tant qu'utilisateur je souhaite pouvoir trier la liste de matériel en fonction de leurs catégories.
 
 Etant donné que la liste de matériel peut être longue si on affiche tout les articles. Il sera possible de trier le matériel en fonctions de certains paramètres. Et cela facilitera le choix et l'affichage du matériel voulu pour le client. 
 Le changement de matériel dans la liste sera presque instantané, plusieurs critères seront disponible. (type de baffle, lumière, ..)
