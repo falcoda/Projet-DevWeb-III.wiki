@@ -4,7 +4,7 @@ J'ai décider d'utiliser git Bash pour windows. J'ai choisi cette options pour p
 
 ## Alexandre
 
-J'utilise webstorm qui intègre un très bon outil pour gérer les branches, les commit et les push tout en gérant le projet. C'est très pratique car tout est intégrer dans webstorm.
+J'utilise webstorm qui intègre un très bon outil pour gérer les branches, les commit et les push tout en gérant le projet. C'est très pratique car tout est intégré dans webstorm.
 
 ## François
 Personnellement, pour effectuer mes commits sur le github j'utilise l'outil github desktop car je le trouve très pratique à utiliser mais également parce c'est l'outil que j'utilisais au premier quadrimestre pour le cours de python.
