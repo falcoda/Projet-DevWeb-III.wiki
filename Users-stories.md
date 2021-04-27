@@ -68,6 +68,7 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 17. (NI et I) En tant qu'utilisateur je souhaite pouvoir trier la liste de matériel en fonction de leurs catégories.
 18. (I et R) En tant qu'utilisateur je souhaite garder la connexion à mon compte avec un cookie lorsque je change de page sur le site ou lorsque je ferme et réouvre mon navigateur internet.
 19. (NI et I) En tant qu'utilisateur je souhaite pouvoir demander un devis automatiser suite à la simulation.
+20. (NI , I et R) En tant qu'utilisateur je souhaite utiliser une barre de navigation afin de naviguer facilement sur le site
 
 
 
