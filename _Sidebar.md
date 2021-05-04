@@ -19,6 +19,7 @@
 * [Choix du backend](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Technologies-backend)
 * [Choix du frontend](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Technologies-frontend)
 * [Choix de l'API](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Description-de-l%27API)
+* [Description de l'API](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Description-des-API)
 * [Choix de la DB](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Choix-DB)
 * [Choix du workflow](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Explication-du-choix-du-Workflow)
 * [Choix des outils git/github](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Outils-utilis%C3%A9s-pour-github)
