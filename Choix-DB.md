@@ -33,6 +33,7 @@ Beaucoup d'alternatives sont disponibles, en voici quelques une :
 
 ### MariaDB 
 > MariaDB est une distribution réellement open source de MySQL
+
 | **Avantages**  | **Inconvénients** |
 | ------------- | ------------- |
 | Mises à jour fréquentes | Peut devenir volumineux |
