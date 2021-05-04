@@ -8,4 +8,5 @@ De plus, lorsque l'on lance des tests avec Cypress nous avons la possibilité de
 
 * Permet le lancement rapide et facile des tests à effectuer sur le projet
 * Cypress gère lui même les temps d'attente, par exemple il n'y a pas besoin de mettre un petit delay après l'ouverture d'un page car cypress attend automatiquement le chargement complet de celle-ci
-* Il permet un débogage facile et rapide via notamment 
+* Il permet un débogage facile et rapide via notamment une fonction qui permet de mettre le test en pause et d'analyser la page
+* Permet de choisir le format du "navigateur" que Cypress utilise afin d'effectuer des tests sur le responsive de la page
