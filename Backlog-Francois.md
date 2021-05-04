@@ -1,6 +1,6 @@
 ## User storie personelle
 
-**(NI et I) En tant qu'utilisateur je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande**
+** 2(NI et I) En tant qu'utilisateur je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande**
 
     Lorsqu'un utilisateur inscrit ou non-inscrit se rend sur la page "materiels" cela envois une requête au serveur qui va chercher dans la DB la liste 
     du matériels et génère du html qui sera la réponse à la requête.
@@ -42,7 +42,7 @@ Afin de faire sa requête vers le serveur, l'utilisateur utilise l'API suivante
 
 ## User storie personelle numéro 2
 
-**(NI et I) En tant qu'utilisateur je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.**
+**1 (NI et I) En tant qu'utilisateur je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.**
 
     Lorsqu'un utilisateur inscrit ou non-inscrit se rend sur la page "A propos" cela envois une requête au serveur qui va renvoyer le HTML de cette page.
 
