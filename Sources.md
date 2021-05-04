@@ -63,3 +63,15 @@ Mise en place du linter :
 * https://www.jetbrains.com/help/webstorm/eslint.html#ws_js_eslint_verify_code
 * https://www.jetbrains.com/help/webstorm/jshint.html
 * https://www.npmjs.com/package/eslint-plugin-react
+
+
+Testing : 
+
+* https://docs.cypress.io/guides/tooling/code-coverage#Using-code-transpilation-pipeline
+* https://livingobjects.com/pourquoi-est-on-passe-de-selenium-a-cypress/
+* https://www.youtube.com/watch?v=CC-1i0bMIoA&t=2024s
+* https://docs.cypress.io/api/commands/task#Tasks-are-merged-automatically
+* https://docs.cypress.io/api/commands/intercept#Waiting-on-a-request
+* https://docs.cypress.io/api/commands/submit#Assertions
+* https://docs.cypress.io/api/table-of-contents
+* https://docs.cypress.io/examples/examples/recipes
