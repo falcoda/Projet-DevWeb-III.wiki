@@ -20,10 +20,10 @@ Dans cette page, nous testons :
 
 Dans cette page, nous testons : 
 
-*Si la page contient bien le formulaire
-*Les boutons et fonctionnalités associés fonctionnent
-*Le devis est bien généré en fonction des choix du client 
-*Les prix et matériel sont bel et bien prit de la base de données 
+* Si la page contient bien le formulaire
+* Les boutons et fonctionnalités associés fonctionnent
+* Le devis est bien généré en fonction des choix du client 
+* Les prix et matériel sont bel et bien prit de la base de données 
 
 
 # Tests  unitaires
