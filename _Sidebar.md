@@ -27,6 +27,7 @@
 * [Choix de l'outil de testing](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Explication-de-l'outil-de-testing)
 * [Devops](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Devops)
 * [Tests](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Tests)
+* [test coverage](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Test-coverage)
 
 # Document utile
 
