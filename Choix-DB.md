@@ -31,6 +31,16 @@ Beaucoup d'alternatives sont disponibles, en voici quelques une :
 | Utilise le language SQL | Plus lent que MY SQL |
 | Compatibilité avec plusieurs languages| |
 
+### MariaDB 
+> MariaDB est une distribution réellement open source de MySQL
+| **Avantages**  | **Inconvénients** |
+| ------------- | ------------- |
+| Mises à jour fréquentes | Peut devenir volumineux |
+| Open source | Mise en cache pourrait être plus rapide |
+| Fonctionne avec de nombreux languages | Pas totalement compatible avec MySQL |
+| Bonnes performances | |
+| Fonctionnalités riches | |
+
 </details>
 
 ### Mongo DB
