@@ -62,5 +62,6 @@ Elle contient ces informations sousce format :
 ## Réponse
 
 Renvoie "success" si l'oppération s'est bien déroulée
+
 Renvoie "isValid" si un des champs est invalide. isValid contient une string des éléments non valide.
 Par exemple si le mail et le nom sont invalide, nous obtiendrons : isValid = "mail-nom"
