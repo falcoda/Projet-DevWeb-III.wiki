@@ -17,7 +17,6 @@ Liste des API mises en place. (Cette liste va être mise à jour au fur et à me
 
 | Description  | Endpoint | Paramètre | Méthode | Réponse |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
-
 | Retourne l'HTML de la page matériel | `/materiels/json` |  | GET | HTML de la page ainsi qu'un JSON avec tout le matériels de l'ASBL |
 | Envoie un mail et sauvegarde dans la DB | `/mail` | adresse mail + nom + prénom + message | POST | renvoie 'succes' ou 'error' en cas d'erreur |
 | Demande de connexion au serveur | `/connexion` | adresse mail + mot de passe | GET| renvoie un réponse booléenne de si l'adresse mail et le mot de passe existent et se correspondent |
