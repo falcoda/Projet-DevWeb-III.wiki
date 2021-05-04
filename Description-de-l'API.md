@@ -3,16 +3,22 @@ Nous avons choisis d'utiliser Express comme module Node JS car il est idéal pou
 Express JS est un Framework basé sur NodeJS, c'est le principal framework pour le développement de serveur en Node.js
 
 Liste des API mises en place. (Cette liste va être mise à jour au fur et à mesure )
-
-## Requètes
+## Routes
 
 | Description  | Endpoint | Paramètre | Méthode | Réponse |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
 | Retourne l'HTML de la page acceuil | `/` |  | GET | HTML de la page |
 | Retourne l'HTML de la page contact | `/contact` |  | GET | HTML de la page |
-| Retourne l'HTML de la page matériel | `/materiels` |  | GET | HTML de la page ainsi qu'un JSON avec tout le matériels de l'ASBL |
+| Retourne l'HTML de la page matériel | `/materiels` |  | GET | HTML de la page  |
 | Retourne l'HTML de la page authentification | `/authentification` |  | GET | HTML de la page |
 | Retourne l'HTML de la page devis | `/devis` |  | GET | HTML de la page |
+| Retourne l'HTML de la page adminintration | `/adminintration ` |  | GET | HTML de la page |
+## Requètes
+
+| Description  | Endpoint | Paramètre | Méthode | Réponse |
+| ------------- | ------------- |  ------------- | ------------- | ------------- |
+
+| Retourne l'HTML de la page matériel | `/materiels/json` |  | GET | HTML de la page ainsi qu'un JSON avec tout le matériels de l'ASBL |
 | Envoie un mail et sauvegarde dans la DB | `/mail` | adresse mail + nom + prénom + message | POST | renvoie 'succes' ou 'error' en cas d'erreur |
 | Demande de connexion au serveur | `/connexion` | adresse mail + mot de passe | GET| renvoie un réponse booléenne de si l'adresse mail et le mot de passe existent et se correspondent |
 | Demande d'inscription au serveur | `/inscription` | nom + prénom + numéro de téléphone +  adresse mail + mot de passe | POST| renvoie 'succes' ou 'error' en cas d'erreur |
