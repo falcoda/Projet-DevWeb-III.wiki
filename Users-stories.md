@@ -49,25 +49,25 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 
 # Toutes les users stories : 
 
-1. (NI et I) En tant qu'utilisateur je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.
-2. (NI et I) En tant qu'utilisateur je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande.
+1. (NI et I) En tant qu'utilisateur je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.[*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Backlog-Francois#user-storie-personelle-num%C3%A9ro-2)
+2. (NI et I) En tant qu'utilisateur je souhaite pouvoir consulter la liste du matériel proposé par l'ASBL afin de pouvoir par la suite passer commande.[*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Backlog-Francois#user-storie-personelle)
 3. (R) En tant que responsable de l'ASBL je souhaite pouvoir rajouter du matériel sur le site afin de ne pas devoir passer par créateur du site.
 4. (R) En tant que responsable de l'ASBL je souhaite pouvoir modifier le nombre d'exemplaire d'un matériel afin de ne pas devoir réencoder celui-ci.
-5. (NI et I) En tant qu'utilisateur je souhaite pouvoir contacter l'ASBL facilement afin de pouvoir poser d'éventuelles questions.
+5. (NI et I) En tant qu'utilisateur je souhaite pouvoir contacter l'ASBL facilement afin de pouvoir poser d'éventuelles questions. [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Backlog-Corentin#user-storie-personelle-1)
 6. (NI) En tant qu'utilisateur je souhaite pouvoir m'inscrire afin d'enregistrer mes choix de matériels.
 7. (R) En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des utilisateurs inscrits afin de les contacter facilement.
-8. (I) En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin d'enregistrer mes choix de matériels.
-9. (NI et I) En tant qu'utilisateur je souhaite pouvoir réaliser une simulation 2D pour un événement avec différents paramètres.
+8. (I) En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin d'enregistrer mes choix de matériels.[*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Backlog-Maxime#user-storie-personelle-1)
+9. (NI et I) En tant qu'utilisateur je souhaite pouvoir réaliser une simulation 2D pour un événement avec différents paramètres. [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Backlog-Alexandre)
 10. (I) En tant qu'utilisateur inscrit je souhaite pouvoir passer une commande afin de gagner du temps. 
 11. (R) En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste des commandes afin d'organiser l'agenda.
 12. (R) En tant que responsable de l'ASBL je souhaite pouvoir consulter la liste du matériel loué(non disponible)afin de voir quel matériel est disponible.
 13. (NI et I) En tant qu'utilisateur je souhaite que mon choix de matériel soit enregistré lorsque je quitte le site afin de ne pas devoir ré encoder ma commande. 
 14. (R) En tant que responsable de l'ASBL je souhaite pouvoir modifier les utilisateurs afin de pouvoir les aider en cas de modification de données.
 15. (I)En tant qu'utilisateur inscrit je souhaite avoir accès à mes commandes passées afin de garder un historique de mes commandes.
-16. (NI et I) En tant qu'utilisateur je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.
-17. (NI et I) En tant qu'utilisateur je souhaite pouvoir trier la liste de matériel en fonction de leurs catégories.
+16. (NI et I) En tant qu'utilisateur je souhaite pouvoir voir la localisation de l'ASBL sur une carte afin de voir si elle n'est pas située trop loin.[*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Backlog-Corentin#user-storie-personelle-2)
+17. (NI et I) En tant qu'utilisateur je souhaite pouvoir trier la liste de matériel en fonction de leurs catégories. [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Backlog-Maxime#user-story-personnelle-3)
 18. (I et R) En tant qu'utilisateur je souhaite garder la connexion à mon compte avec un cookie lorsque je change de page sur le site ou lorsque je ferme et réouvre mon navigateur internet.
-19. (NI et I) En tant qu'utilisateur je souhaite pouvoir demander un devis automatiser suite à la simulation.
+19. (NI et I) En tant qu'utilisateur je souhaite pouvoir demander un devis automatiser suite à la simulation. [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Backlog-Alexandre)
 20. (NI , I et R) En tant qu'utilisateur je souhaite utiliser une barre de navigation afin de naviguer facilement sur le site
 21. (R) En tant que gestionnaire du site, je souhaite avoir un captcha afin d'éviter les attaques de pirates informatiques.
 
