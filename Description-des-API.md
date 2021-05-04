@@ -7,7 +7,7 @@ Il s'agit d'une requète 'POST'. Celle-ci va permettre d'obtenir le panier d'un 
 ## request.body.mail
 
 Cette requète permettre d'obtenir le mail de la personne actuellement connecté au site. 
-Elle contient le mail sous ce format : {"mail":"michelt@rgrg.ege"}
+Elle contient le mail sous ce format : {"mail":"nom@mail.be"}
 
 ## Réponse
 
