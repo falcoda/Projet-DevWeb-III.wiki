@@ -17,10 +17,15 @@ Liste des API mises en place. (Cette liste va être mise à jour au fur et à me
 
 | Description  | Endpoint | Paramètre | Méthode | Réponse |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
-| Retourne l'HTML de la page matériel | `/materiels/json` |  | GET | HTML de la page ainsi qu'un JSON avec tout le matériels de l'ASBL |
+| Retourne un json contenant le matériel | `/materiels/json` |  | GET | HTML de la page ainsi qu'un JSON avec tout le matériels de l'ASBL |
 | Envoie un mail et sauvegarde dans la DB | `/mail` | adresse mail + nom + prénom + message | POST | renvoie 'succes' ou 'error' en cas d'erreur |
 | Demande de connexion au serveur | `/connexion` | adresse mail + mot de passe | GET| renvoie un réponse booléenne de si l'adresse mail et le mot de passe existent et se correspondent |
 | Demande d'inscription au serveur | `/inscription` | nom + prénom + numéro de téléphone +  adresse mail + mot de passe | POST| renvoie 'succes' ou 'error' en cas d'erreur |
+| Retourne le nom et le nombre des produits d'un panier d'un client | `/panier` | nom + nombre | POST |un json contenant le nombre et le nom d'un article |
+| Ajoute un matériel dans la base de donnée | `/ajouterMateriel` | nom + nombre + prix + id_catégorie + description | POST | sucess si bien envoyé |
+| Demande des utilisateurs inscrit sur le site | `/liste_utilisateur` | nom + prénom + numéro de téléphone + email | GET | un json contenant une liste d'utilisateurs |
+| Demande le nombre d'un article proposé à la location | `/nombre_materiel` | nom + nombre | POST | un json contenant une liste du nombre des matériel + inscit un nouveau nombre dans la base de donnée si nécésssaire |
+
 
 ## Règles de nommages 
 
