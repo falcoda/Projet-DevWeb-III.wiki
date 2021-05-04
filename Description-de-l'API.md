@@ -46,5 +46,6 @@ Pour créer une documentation il faut
 
 ## Test de l'API
 Afin de tester notre API nous utilisons également l'outil Postman, qui a l'avantage de regrouper les test et la documentation. Il permet également de sauvegarder des requêtes afin de les effectués rapidement.
+[Lien Postman](https://www.postman.com/projetdev/workspace/projetdev/collection/15083626-64cde491-607f-4f57-b941-92cc59ed6581?ctx=documentation)
 
 
