@@ -24,6 +24,7 @@
 * [Choix du workflow](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Explication-du-choix-du-Workflow)
 * [Choix des outils git/github](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Outils-utilis%C3%A9s-pour-github)
 * [Choix de l'arboresence](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Explication-de-l%27arboresence-et-des-fichiers-utilis%C3%A9s)
+* [Choix de l'outil de testing](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Explication-de-l'outil-de-testing)
 
 # Document utile
 
