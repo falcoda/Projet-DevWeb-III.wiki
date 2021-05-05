@@ -1,4 +1,23 @@
+# Tests  unitaires
+
+## Définition
+
+Tout d'abord le test unitaire est le premier test à effectuer sur son produit car il va tester séparément chaque "portion"(ou unitée). Ainsi il sera possible de détecté les petites erreurs locales et il est important que chaque unité soit testée scrupuleusement.
+Pour réaliser les différents test sur ses unités , on y défini des valeurs d'entrée et de sortie du test et si les valeurs prévue ne sont pas les mêmes que celles qu'on reçoit l'erreur est détectée et corrigée.
+Et donc via le test unitaire, on s'assure que l'unité testée répond aux spécifications fonctionnelles et qu'elle fonctionne correcteur en toute circonstances.
+
+Pas encore implémentés
+
 # Tests d'intégrations
+
+## Définition
+Tout d'abord le test d'intégration est la suite logique au test unitaire car après avoir tester les unités individuellement.
+Il va naturellement détecté les erreurs qui n'ont pas été détecté par les tests unitaires. 
+On va principalement vérifier l'aspect fonctionnel, les performances et la fiabilité du logiciel.
+Et donc la grande différence avec les test unitaire est que nous allons tester le produit au complet et non plus chaque unité du produit séparément. 
+C'est très important de tester si le prototype assemblé est fonctionnel et si il répond aux attentes du client.
+Il existe plusieurs méthodes pour les tests d'intégration, quelques exemples : Top-down, Bottom-up, Sandwich, ..
+
 
 ## Test page matériel
 Dans cette page, nous testons : 
@@ -28,9 +47,7 @@ Dans cette page, nous testons :
 
 (à faire)
 
-
-# Tests  unitaires
-Pas encore implémentés
-
 # Test end 2 end
+
+## définition
 pas encore implémentés
