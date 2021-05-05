@@ -50,4 +50,9 @@ Dans cette page, nous testons :
 # Test end 2 end
 
 ## définition
+
+Le test end 2 end est une technique qui va tester l'ensemble du produit du début à la fin sans rien oublier. Il permet de vérifier que toutes les pièces assemblées sont fonctionnelles du point de vue utilisateur. L'objectif principal ici est de tester si l'expérience de l'utilisateur se déroule sans problème et donc la technique la plus répandue est de simuler le scénario de l'utilisateur qui utilise le produit fini pour voir si il ne rencontre aucun soucis.
+C'est donc le test final du projet et la grande différence avec le test d'intégration c'est que l'ont rajoute une couche en se mettant dans la peau de l'utilisateur.
+Si le test est réussi, le produit est fini et est prêt à être livré pour qu'il soit mit en ligne.
+
 pas encore implémentés
