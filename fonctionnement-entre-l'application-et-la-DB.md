@@ -48,6 +48,6 @@ Voici le code associé a l'ajout du commentaire dans la base de donnée
 		});
 	});
 
-* let con = mysql.createConnection : Objet contenant les données de la base de donnée, tel que l'adresse de la base de donnée, ainsi que les identifiants de co,nnexions
+* let con = mysql.createConnection : Objet contenant les données de la base de donnée, tel que l'adresse du serveur de bases de données, les identifiants de connexions ainsi que le nom de la base de donnée.
 * con.connect() : permet d'initialiser la connexion à la base de donnée
-* con.query() : permet d'effectuer une requète sql à la base de donnée à la quelle on est connectés
+* con.query() : permet d'effectuer une requète sql à la base de donnée à la quelle on est connecté
