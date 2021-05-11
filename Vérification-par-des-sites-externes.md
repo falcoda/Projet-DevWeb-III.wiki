@@ -2,6 +2,6 @@
 
 ![Securisation du site 1](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/securisation1.png)
 
-# =============================================
+# ===================================
 
 ![Securisation du site 2](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/securisation2.png)
