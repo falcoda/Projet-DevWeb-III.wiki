@@ -63,4 +63,9 @@ Dans les cas ou nous avons besoin d'un retour d'information d ela base de  donn�
 
 Afin de sécuriser au mieux notre base de donnée, celle-ci n'est pas accessible depuis l'extérieur.
 
-backup google drive
+Seul le serveur a accès à celle-ci. 
+
+
+# Sauvegarde
+
+Afin d'éviter toute perte de donnée, nous allons mettre en place un backup des données toutes les 48H. Celui-ci va être enregistré sur le google drive de l'ASBL
