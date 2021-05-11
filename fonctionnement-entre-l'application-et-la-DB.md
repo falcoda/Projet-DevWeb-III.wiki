@@ -61,4 +61,4 @@ Dans les cas ou nous avons besoin d'un retour d'information d ela base de  donn�
 
 # Sécuritée de la base de donnée
 
-Afin de sécuriser au mieux notre base de donnée, celle-ci n'est pas accèssible depuis l'extérieur.
+Afin de sécuriser au mieux notre base de donnée, celle-ci n'est pas accessible depuis l'extérieur.
