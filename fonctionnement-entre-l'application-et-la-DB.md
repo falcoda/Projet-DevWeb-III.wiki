@@ -65,6 +65,7 @@ Afin de sécuriser au mieux notre base de donnée, celle-ci n'est pas accessible
 
 Seul le serveur a accès à celle-ci. 
 
+![refus de connexion à la base de donnée](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/database_refus.png)
 
 # Sauvegarde
 
