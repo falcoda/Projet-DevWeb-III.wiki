@@ -5,3 +5,10 @@
 # ===================================
 
 ![Securisation du site 2](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/securisation2.png)
+
+# Test d'accessibilité
+
+Afin de tester l'accessibilité de notre site nous avons utilisé le site WAVE
+Voici le résultat obtenus
+
+![test accessib](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/test%20accessib.PNG)
