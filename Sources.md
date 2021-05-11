@@ -75,3 +75,12 @@ Testing :
 * https://docs.cypress.io/api/commands/submit#Assertions
 * https://docs.cypress.io/api/table-of-contents
 * https://docs.cypress.io/examples/examples/recipes
+
+Mentions légales : 
+
+* https://fr.orson.io/1371/generateur-mentions-legales
+* https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es
+
+Mise en place https : 
+* https://nodejs.org/en/knowledge/HTTP/servers/how-to-create-a-HTTPS-server/
+* 
