@@ -38,6 +38,7 @@
 * [ mesures prises pour la sécurité](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/mesures-prises-pour-la-s%C3%A9curit%C3%A9)
 * [liste de toutes les logiciels/outils](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/liste-de-toutes-les-logiciels-outils)
 * [ mesures prises d'un point de vue légal](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/mesures-d'un-point-de-vue-l%C3%A9gal)
+* [Tests de sécurité](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/V%C3%A9rification-par-des-sites-externes)
 
 # Document utile
 
