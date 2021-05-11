@@ -36,3 +36,5 @@ Voici deux commandes utiles lorsque vous avez un fail2ban sur votre serveur :
       
        sudo fail2ban-client status sshd  ==>  Voir la listes des adresses ip bannies
        sudo fail2ban-client set sshd unbanip [...]  ==>   Dé bannir quelqu'un via son addresse ip
+
+3. Nous avons également généré des mots de passes alléatoirs avec le site "https://www.motdepasse.xyz/" afin d'augmenter la sécurité de ceux-ci
