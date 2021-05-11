@@ -1,1 +1,1 @@
-comming soon
+parler fail to ban
