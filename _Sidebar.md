@@ -30,7 +30,7 @@
 * [test coverage](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Test-coverage)
 # Explications 
 
-[fonctionnement entre l'application et la DB](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/fonctionnement-entre-l'application-et-la-DB)
+* [fonctionnement entre l'application et la DB](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/fonctionnement-entre-l'application-et-la-DB)
 
 # Sécurisation
 * [ mesures prises pour la sécurité](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/mesures-prises-pour-la-s%C3%A9curit%C3%A9)
