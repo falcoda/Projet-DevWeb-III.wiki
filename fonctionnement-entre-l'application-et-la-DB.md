@@ -57,3 +57,8 @@ Dans les cas ou nous avons besoin d'un retour d'information d ela base de  donn�
       con.query("SELECT ... from ...", function (err, result) {
 		response.send(JSON.stringify(result));
       });
+
+
+# Sécuritée de la base de donnée
+
+Afin de sécuriser au mieux notre base de donnée, celle-ci n'est pas accèssible depuis l'extérieur.
