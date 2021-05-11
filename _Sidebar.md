@@ -30,7 +30,7 @@
 * [test coverage](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Test-coverage)
 
 # Sécurisation
-
+* [ mesures prises pour la sécurité](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/mesures-prises-pour-la-s%C3%A9curit%C3%A9)
 
 # Document utile
 
