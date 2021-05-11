@@ -28,6 +28,8 @@
 * [Devops](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Devops)
 * [Tests](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Tests)
 * [test coverage](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Test-coverage)
+* [Choix du serveur](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Choix-du-serveur)
+
 # Explications 
 
 * [fonctionnement entre l'application et la DB](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/fonctionnement-entre-l'application-et-la-DB)
