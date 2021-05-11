@@ -11,7 +11,7 @@ Voici comment nous nous y sommes pris :
          openssl x509 -req -days 9999 -in csr.pem -signkey key.pem -out cert.pem
          rm csr.pem
 
-#### Ensuite nous utilisons c'est deux clés dans les options de démarrage de notre serveur afin que notre site web soit accessible via le protocole https.
+#### Ensuite nous utilisons ces deux clés dans les options de démarrage de notre serveur afin que notre site web soit accessible via le protocole https.
            
         let https = require("https");
         let fs = require("fs");
