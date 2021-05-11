@@ -1,0 +1,53 @@
+# Fonctionnement de la DB
+
+Afin d'utiliser notre base de donnée avec le serveur Node Js nous utilisons des requètes du modules "my SQL"
+Voici un exemple concret afin de comprendre au mieux le fonctionnement des interractions entre la base de donnée et le site web. 
+
+# Partie web 
+
+Nous retrouvons une interface comprenant différents champs. Ceux-ci permettent de récupèrer les valeurs entrées dans le formulaire via l'attribut 'value'. 
+
+![formulaire contact](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/formulaire_contact.png)
+
+Lorsque l'utilisateur envoi le formulaire via le bouton 'envoyer', celui-ci est transmis au serveur node js via une requète XHR. 
+
+Voici la structure de nos différentes requètes (ici il s'agit de la requète permettant d'envoyer le formulaire de contact)
+
+	let xhr = new XMLHttpRequest();
+
+	xhr.open("POST", "/mail");
+	xhr.setRequestHeader("content-type", "application/json");
+	xhr.onload = function () {
+		.
+		.
+		.
+		}
+	};
+	xhr.send(JSON.stringify(data));
+
+La variable data contient un objets contenant les informations rentrées par l'utilisateurs
+
+       {nom: "Francois", prenom: "charlier", mail: "charlierfr@outlook.fr", commentaire: "voici un commentaire"}
+
+# Partie serveur
+
+La requète envoyée est reçue par le serveur via l'url /contact . Nous traitons ensuite les données. 
+Afin d'enregistrer celle-ci dans la base de donnée, nous utilisons les commandes du module "mySQL". 
+
+Voici le code associé a l'ajout du commentaire dans la base de donnée 
+
+	let con = mysql.createConnection({
+		host: "localhost",
+		user: "root",
+		password: "root",
+		database: "falcohm"
+	});
+	con.connect(function (err) {
+	if (err) throw err;
+		con.query("INSERT INTO messages (identite, mail, message) VALUES (?, ?, ?)", [request.body.nom + " " + request.body.prenom, request.body.mail, request.body.commentaire], function (err, result) {
+		});
+	});
+
+* let con = mysql.createConnection : Objet contenant les données de la base de donnée, tel que l'adresse de la base de donnée, ainsi que les identifiants de co,nnexions
+* con.connect() : permet d'initialiser la connexion à la base de donnée
+* con.query() : permet d'effectuer une requète sql à la base de donnée à la quelle on est connectés
