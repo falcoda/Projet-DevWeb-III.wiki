@@ -52,7 +52,7 @@ Voici le code associé a l'ajout du commentaire dans la base de donnée
 * con.connect() : permet d'initialiser la connexion à la base de donnée
 * con.query() : permet d'effectuer une requète sql à la base de donnée à la quelle on est connecté
 
-Dans les cas ou nous avons besoin d'un retour d'information d ela base de  donnée (tel que des sélects), nous le serveur les renvoie vers les utilisateurs grace aux commandes suivante
+Dans les cas ou nous avons besoin d'un retour d'information d ela base de  donnée (tel que des sélects), le serveur nous les renvoie vers les utilisateurs grace aux commandes suivante
 
       con.query("SELECT ... from ...", function (err, result) {
 		response.send(JSON.stringify(result));
