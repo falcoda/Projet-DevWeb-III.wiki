@@ -20,3 +20,6 @@ Première présentation du site au client.
 
 2/04/2021 : 
 Le client est content du design du site.
+
+3/05/2021: 
+Nous avons montré le site au client. Celui-ci trouve qu'il serait intéressant de déployer des mails automatiques pour les commandes
