@@ -268,3 +268,16 @@ Cette requête vas permettre d'enregistrer le devis automatique dans l'onglet pa
 
 Après avoir généré le devis, l'utilisateur peut décider d'ajouter au panier ses articles. Lorsqu'il appuera  sur ce bouton, une requête à la base de données vas être créer et on va y insérer les données du nouveau panier si le panier est vide. 
 Si le panier n'est pas vide, une alerte apparaît pour dire que le panier est déjà rempli! (Pour éviter de supprimer une figuration faites par l'utilisateur).
+
+
+# /reset-panier 
+
+## Description
+
+Il s'agit d'une requête "POST" qui permet de supprimer les objets qui se trouvent dans le panier. 
+
+## Requête
+
+Tout d'abord lorsque l'utilisateur clique sur le bouton et que son panier est rempli. 
+La fonction fait un appel à la DB pour sélectionner les articles et le panier de l'utilisateur. Après les avoir obtenu la requête vas supprimer le panier et la page sera refresh.
+Dans le cas où le panier est vide, une simple alerte est créée pour dire que le panier est déjà vide.
