@@ -23,12 +23,11 @@ Liste des API mises en place. (Cette liste va être mise à jour au fur et à me
 | Demande d'inscription au serveur | `/inscription` | nom + prénom + numéro de téléphone +  adresse mail + mot de passe | POST| renvoie 'succes' ou 'error' en cas d'erreur |
 | Retourne le nom et le nombre des produits d'un panier d'un client | `/panier` | nom + nombre | POST |un json contenant le nombre et le nom d'un article [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Description-des-API#localhost80panier)|
 | Ajoute un matériel dans la base de donnée | `/ajouterMateriel` | nom + nombre + prix + id_catégorie + description | POST | sucess si bien envoyé |
-| Demande des utilisateurs inscrit sur le site | `/liste_utilisateur` | nom + prénom + numéro de téléphone + email | GET | un json contenant une liste d'utilisateurs |
-| Demande le nombre d'un article proposé à la location | `/nombre_materiel` | nom + nombre | POST | un json contenant une liste du nombre des matériel + inscit un nouveau nombre dans la base de donnée si nécésssaire |
-| Demande le panier d'un utilisateur | `/panier` | nom  + nombre  | POST | un json contenant une liste de matériel |
-| Demande toutes les commandes passées | `/all-commande` | id commande + mail + nom matériel + nombre matériel + prix + date de la commande  | GET | un json contenant une liste des commandes |
-| Demande les commandes d'un utilisateur | `/commande` | id commande + mail + nom matériel + nombre matériel + prix + date de la commande  | POST| un json contenant une liste des commandes |
-| Permet de passer une commander | `/commande-utilisateur` | id utilisateur + date + nom matériel + nombre  | POST | Permet de passer une commande |
+| Demande des utilisateurs inscrit sur le site | `/liste_utilisateur` | nom + prénom + numéro de téléphone + email | GET | un json contenant une liste d'utilisateurs [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Description-des-API#liste-utilisateur) |
+| Demande le nombre d'un article proposé à la location | `/nombre_materiel` | nom + nombre | POST | un json contenant une liste du nombre des matériel + inscit un nouveau nombre dans la base de donnée si nécésssaire [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Description-des-API#nombre-materiel) |
+| Demande toutes les commandes passées | `/all-commande` | id commande + mail + nom matériel + nombre matériel + prix + date de la commande  | GET | un json contenant une liste des commandes [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Description-des-API#all-commande)|
+| Demande les commandes d'un utilisateur | `/commande` | id commande + mail + nom matériel + nombre matériel + prix + date de la commande  | POST| un json contenant une liste des commandes [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Description-des-API#commande)|
+| Permet de passer une commander | `/commande-utilisateur` | id utilisateur + date + nom matériel + nombre  | POST | Permet de passer une commande [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Description-des-API#commande-utilisateur)|
 | Permet de créer un nouveau panier | `/nouveau-panier` | mail + id matériel + nom matériel + nombre  | POST | Permet de créer un panier pour un utilisateur |
 | Permet de supprimer un panier | `/reset-panier` | mail   | POST | Permet de supprimer un panier |
 
