@@ -25,7 +25,8 @@ Liste des API mises en place. (Cette liste va être mise à jour au fur et à me
 | Ajoute un matériel dans la base de donnée | `/ajouterMateriel` | nom + nombre + prix + id_catégorie + description | POST | sucess si bien envoyé |
 | Demande des utilisateurs inscrit sur le site | `/liste_utilisateur` | nom + prénom + numéro de téléphone + email | GET | un json contenant une liste d'utilisateurs |
 | Demande le nombre d'un article proposé à la location | `/nombre_materiel` | nom + nombre | POST | un json contenant une liste du nombre des matériel + inscit un nouveau nombre dans la base de donnée si nécésssaire |
-
+| Demande le panier d'un utilisateur | `/panier` | nom + nombre  | POST | un json contenant une liste de matériel |
+| Demande le panier d'un utilisateur | `/panier` | nom + nombre  | POST | un json contenant une liste de matériel |
 
 ## Règles de nommages 
 
