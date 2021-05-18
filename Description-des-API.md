@@ -253,3 +253,18 @@ Cette requète permettre d'obtenir le panier d'un utilisateur.
 Cela va ensuite insérer ces données dans la table commande pour un utilisateur. Le panier de cet utilisateur va également être rénitialisé.
 
 Ensuite, la fonction "envoyerCommandeMail(idCom)" est appellée. Celle-ci va récuperer la nouvelle commande créée afin d'envoyer un mail en HTML a l'utilisateur concerné. 
+
+
+# /nouveau-panier 
+
+## Description 
+
+Il s'agit d'une requête "POST" elle va permettre de rajouter le matériel génère par la simulation et le devis. 
+Directement via un bouton 
+
+## Requête
+
+Cette requête vas permettre d'enregistrer le devis automatique dans l'onglet panier du client. 
+
+Après avoir généré le devis, l'utilisateur peut décider d'ajouter au panier ses articles. Lorsqu'il appuera  sur ce bouton, une requête à la base de données vas être créer et on va y insérer les données du nouveau panier si le panier est vide. 
+Si le panier n'est pas vide, une alerte apparaît pour dire que le panier est déjà rempli! (Pour éviter de supprimer une figuration faites par l'utilisateur).
