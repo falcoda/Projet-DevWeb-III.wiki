@@ -38,3 +38,25 @@ Voici deux commandes utiles lorsque vous avez un fail2ban sur votre serveur :
        sudo fail2ban-client set sshd unbanip [...]  ==>   Dé bannir quelqu'un via son addresse ip
 
 3. Nous avons également généré des mots de passes alléatoirs avec le site "https://www.motdepasse.xyz/" afin d'augmenter la sécurité de ceux-ci
+
+
+# Sécurité logicielle
+Afin de se proteger contre les attaques de brut force et des attaques DDOS, nous avons rajouté un module node JS permettant de limiter le nombre de requètes par minutes. 
+
+## Installation 
+Il suffit d'installer le module directement sur le serveur
+
+      npm install --save express-rate-limit
+
+## Utilisation 
+
+Nous avons paramètrer le plugin de la manière suivante : 
+
+      const limiter = rateLimit({
+         windowMs: 60 * 1000,
+         max: 250
+      });
+      app.use(limiter);
+
+Nous limitons le nombre de requètes a 250 par minutes.
+
