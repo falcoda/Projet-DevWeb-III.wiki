@@ -15,6 +15,9 @@ Voici la structure de nos différentes requètes (ici il s'agit de la requète p
 
 	let xhr = new XMLHttpRequest();
 
+
+
+
 	xhr.open("POST", "/mail");
 	xhr.setRequestHeader("content-type", "application/json");
 	xhr.onload = function () {
@@ -30,18 +33,22 @@ La variable data contient un objets contenant les informations rentrées par l'u
        {nom: "Francois", prenom: "charlier", mail: "charlierfr@outlook.fr", commentaire: "voici un commentaire"}
 
 # Partie serveur
-
 La requète envoyée est reçue par le serveur via l'url /contact . Nous traitons ensuite les données. 
 Afin d'enregistrer celle-ci dans la base de donnée, nous utilisons les commandes du module "mySQL". 
 
-Voici le code associé a l'ajout du commentaire dans la base de donnée 
+Voici le code associé a la connexion de la base de donnée. Elle est effectuée une seule fois lors du démarrage du serveur.
 
-	let con = mysql.createConnection({
+       let con = mysql.createConnection({
 		host: "localhost",
-		user: "root",
-		password: "root",
+		user: "user",
+		password: "pswd",
 		database: "falcohm"
 	});
+
+
+
+Voici le code associé a l'ajout du commentaire dans la base de donnée 
+
 	con.connect(function (err) {
 	if (err) throw err;
 		con.query("INSERT INTO messages (identite, mail, message) VALUES (?, ?, ?)", [request.body.nom + " " + request.body.prenom, request.body.mail, request.body.commentaire], function (err, result) {
@@ -74,3 +81,7 @@ L'utilisateur dispose de ces privilèges : INSERT, SELECT, UPDATE, DELETE
 # Sauvegarde
 
 Afin d'éviter toute perte de donnée, nous allons mettre en place un backup des données toutes les 48H. Celui-ci va être enregistré sur le google drive de l'ASBL
+
+# Schéma de la DB
+
+![diagrame de notre db](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/schemaDB.PNG)
