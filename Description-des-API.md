@@ -65,3 +65,149 @@ Renvoie "success" si l'oppération s'est bien déroulée
 
 Renvoie "isValid" si un des champs est invalide. isValid contient une string des éléments non valide.
 Par exemple si le mail et le nom sont invalide, nous obtiendrons : isValid = "mail-nom"
+
+# /liste-utilisateur
+
+## Description
+
+Il s'agit d'une requète 'GET'. Celle-ci va permettre d'obtenir une liste des utilisateurs. 
+
+## Requete à la base de donnée
+
+Cette requète permettre d'obtenir le mail, le nom, le prenom et le numero de téléphone des utilisateurs enregistrés dans la base de donnée.
+
+## Réponse
+
+Cette réponse contient la liste des utilisateurs sous format JSON. Voici sa structure : 
+
+       [
+		{
+			"nom": "michel",
+			"prenom": "jean",
+			"numero": "042042424",
+			"mail": "michel@mail.be"
+		},
+		{
+			"nom": "corentin",
+			"prenom": "dallenogare",
+			"numero": "0471040755",
+			"mail": "corentda@hotmail.fr"
+		},
+	]
+
+| Champs  | Type | Description | 
+| ------------- | ------------- |  ------------- | 
+| nom | string | Le nom d'un membre | 
+| prénom | string | Le prénom d'un membre | 
+| numéro | string | Le numéro de téléphone | 
+| mail | string | Le mail d'un membre | 
+
+
+# /nombre-materiel
+
+## Description
+
+Il s'agit d'une requète 'POST'. Celle-ci va permettre de modifier le nombre d'un matériel posséder par l'ASBL. Cette modification va s'enregistrer en base de donnée.
+
+## Requete 
+
+Une première requète permet de récuperer le nom et le nombre d'un matériel. Nous allons ensuite comparer si ces nombres sont différents à ceux rentré par l'administrateur.
+Si oui, alors nous effectuons une requète pour enregistrer ces données dans la table matériel
+
+
+# /all-commande
+
+## Description
+
+Il s'agit d'une requète 'GET'. Celle-ci va permettre d'obtenir une liste de toutes les commandes de tout les utilisateurs. 
+
+## Requete à la base de donnée
+
+Cette requète permettre d'obtenir l'id de la commande, le mail, le nom d'un matériel, le nombre et le prix des commandes de tout les utilisateurs.
+
+## Réponse
+
+Cette réponse contient la liste des commandes sous format JSON. Voici sa structure : 
+
+       [
+		{
+			"id_commande": 1,
+			"adressemail": "corent@mail.be",
+			"nom": "mth30",
+			"nombre": 4,
+			"prix": 80,
+			"date": "2021-05-13T22:00:00.000Z"
+		},
+		{
+			"id_commande": 3,
+			"adressemail": "michel@mail.be",
+			"nom": "nexo SI 2000",
+			"nombre": 6,
+			"prix": 240,
+			"date": "2021-05-13T22:00:00.000Z"
+		},
+	]
+
+| Champs  | Type | Description | 
+| ------------- | ------------- |  ------------- | 
+| nom | string | Le nom d'un matériel | 
+| nombre | integer | Le nombre de fois l'article | 
+| date | string | La date de la commande | 
+| adressemail | string | Le mail d'un membre | 
+| id_commande | integer | Le numéro de la commande | 
+| prix | integer | Le prix total de cet article | 
+
+# /commande
+
+## Description
+
+Il s'agit d'une requète 'POST'. Celle-ci va permettre d'envoyer les commande d'un utilisateur bien spécifique
+
+## Requete à la base de donnée
+
+Cette requète permettre d'obtenir l'id de la commande, le mail, le nom d'un matériel, le nombre et le prix des commandes d'un utilisateur.
+
+## Réponse
+
+Cette réponse contient la liste des commandes sous format JSON. Voici sa structure : 
+
+       [
+		{
+			"id_commande": 1,
+			"adressemail": "corent@mail.be",
+			"nom": "mth30",
+			"nombre": 4,
+			"prix": 80,
+			"date": "2021-05-13T22:00:00.000Z"
+		},
+		{
+			"id_commande": 2,
+			"adressemail": "corent@mail.be",
+			"nom": "nexo SI 2000",
+			"nombre": 6,
+			"prix": 240,
+			"date": "2021-05-13T22:00:00.000Z"
+		},
+	]
+
+| Champs  | Type | Description | 
+| ------------- | ------------- |  ------------- | 
+| nom | string | Le nom d'un matériel | 
+| nombre | integer | Le nombre de fois l'article | 
+| date | string | La date de la commande | 
+| adressemail | string | Le mail d'un membre | 
+| id_commande | integer | Le numéro de la commande | 
+| prix | integer | Le prix total de cet article | 
+
+# /commande-utilisateur
+
+## Description
+
+Il s'agit d'une requète 'POST'. Celle-ci va permettre a un utilisateur de passer une commande
+## Requete
+
+Cette requète permettre d'obtenir le panier d'un utilisateur.
+
+Cela va ensuite insérer ces données dans la table commande pour un utilisateur. Le panier de cet utilisateur va également être rénitialisé.
+
+Ensuite, la fonction "envoyerCommandeMail(idCom)" est appellée. Celle-ci va récuperer la nouvelle commande créée afin d'envoyer un mail en HTML a l'utilisateur concerné. 
