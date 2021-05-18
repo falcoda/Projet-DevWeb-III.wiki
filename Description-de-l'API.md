@@ -26,8 +26,8 @@ Liste des API mises en place. (Cette liste va être mise à jour au fur et à me
 | Demande des utilisateurs inscrit sur le site | `/liste_utilisateur` | nom + prénom + numéro de téléphone + email | GET | un json contenant une liste d'utilisateurs |
 | Demande le nombre d'un article proposé à la location | `/nombre_materiel` | nom + nombre | POST | un json contenant une liste du nombre des matériel + inscit un nouveau nombre dans la base de donnée si nécésssaire |
 | Demande le panier d'un utilisateur | `/panier` | nom  + nombre  | POST | un json contenant une liste de matériel |
-| Demande toutes les commandes passées | `/all-commande` | id commande + mail + nom matériel + nombre matériel + prix + date de la commande  | get | un json contenant une liste des commandes |
-| Demande les commandes d'un utilisateur | `/commande` | id commande + mail + nom matériel + nombre matériel + prix + date de la commande  | post | un json contenant une liste des commandes |
+| Demande toutes les commandes passées | `/all-commande` | id commande + mail + nom matériel + nombre matériel + prix + date de la commande  | GET | un json contenant une liste des commandes |
+| Demande les commandes d'un utilisateur | `/commande` | id commande + mail + nom matériel + nombre matériel + prix + date de la commande  | POST| un json contenant une liste des commandes |
 | Permet de passer une commander | `/commande-utilisateur` | id utilisateur + date + nom matériel + nombre  | POST | Permet de passer une commande |
 | Permet de créer un nouveau panier | `/nouveau-panier` | mail + id matériel + nom matériel + nombre  | POST | Permet de créer un panier pour un utilisateur |
 | Permet de supprimer un panier | `/reset-panier` | mail   | POST | Permet de supprimer un panier |
