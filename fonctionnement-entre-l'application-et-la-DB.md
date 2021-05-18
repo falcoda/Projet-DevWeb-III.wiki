@@ -64,7 +64,10 @@ Dans les cas ou nous avons besoin d'un retour d'information d ela base de  donn�
 Afin de sécuriser au mieux notre base de donnée, celle-ci n'est pas accessible depuis l'extérieur.
 
 Seul le serveur a accès à celle-ci. 
-Nous avons également créé qu'un seul utilisateur. Celui-ci est protégé par un mot de passe généré alléatoirement
+Nous avons également créé qu'un seul utilisateur. Celui-ci est protégé par un mot de passe généré alléatoirement. Le nom d'utilisateur a également été généré alléatoirement avec [ce site](https://www.motdepasse.xyz/).
+
+L'utilisateur dispose de ces privilèges : INSERT, SELECT, UPDATE, DELETE
+      
 
 ![refus de connexion à la base de donnée](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/database_refus.png)
 
