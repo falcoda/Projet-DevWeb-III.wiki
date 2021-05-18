@@ -1,3 +1,45 @@
+# /matériel/json
+
+## Description
+
+Il s'agit d'une requète 'GET'. Celle-ci va permettre d'obtenir la liste du matériel de l'ASBL.
+
+
+## Réponse
+
+Cette requète contient la liste du matériel de l'ASBL sous format JSON. Voici un exemple de réponse : 
+
+	[
+		{
+			"nom": "mth30",
+			"id_materiel": 1,
+			"prix": 20,
+			"description": "Petit caisson de basses 12\" de 300W",
+			"nombre": 1,
+			"en_location": 0,
+			"nom_categorie": "caisson"
+		},
+		{
+			"nom": "mth4654",
+			"id_materiel": 8,
+			"prix": 40,
+			"description": "il s'agit d'un caisson de 1500W en 21\". ",
+			"nombre": 1,
+			"en_location": 0,
+			"nom_categorie": "caisson"
+		}
+	]
+
+| Champs  | Type | Description | 
+| ------------- | ------------- |  ------------- | 
+| nom | string | Le nom d'un matériel | 
+| nombre | Number | Le nombre de fois le matériel que l'asbl possède | 
+| id_materiel | Number | L'id d'un matériel | 
+| prix | Number | Le prix d'un matériel | 
+| description | string | La description d'un matériel | 
+| en_location | booléen| Si le matériel est loué | 
+| nom_categorie | string | Le nom de la catégorie du matériel | 
+
 # /panier
 
 ## Description
