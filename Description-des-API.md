@@ -1,4 +1,4 @@
-# localhost:80/panier
+# /panier
 
 ## Description
 
@@ -34,7 +34,7 @@ Cette requète contient le panier d'un client sous format JSON. Voici un exemple
 | nombre | Number | Le nombre de fois le matériel présent dans le panier | 
 
 
-# localhost:80/mail
+# /mail
 
 ## Description
 
