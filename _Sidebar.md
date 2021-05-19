@@ -44,3 +44,7 @@
 
 * [Sources](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Sources)
 * [Fonctionnement du groupe](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Fonctionnement-du-groupe)
+
+# Conclusion
+
+* [Conclusion](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Conclusion)
