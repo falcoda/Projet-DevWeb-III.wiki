@@ -5,7 +5,7 @@
 > 9.(NI et I) En tant qu'utilisateur je souhaite pouvoir réaliser une simulation automatiser pour un événement avec différents paramètres.
 
 
-La page devis est la page qui vas accueillir la simulation 2D pour l'utilisateur. Cette simulation sera en 2D et le client aura la possibilité de choisir différents paramètres pour la simulation. Cette simulation a pour but de créer une simulation afin que le client ait un prévisuel sur la dispositions des baffles pour la prestation qu'on pourrait faire. La simulation sera une proposition sur base de ses paramètre et créer automatiquement en fonction de ses paramètre mais il pourra la modifier à sa guise et envoyer un mail avec le devis modifié pour qu'on en discute par après avec lui. 
+La page devis est la page qui vas accueillir la simulation automatiser pour l'utilisateur. Cette simulation sera automatique et le client aura la possibilité de choisir différents paramètres pour la simulation. Cette simulation a pour but de créer une simulation afin que le client ait un pré visuel sur la dispositions des baffles pour la prestation qu'on pourrait faire. La simulation sera une proposition sur base de ses paramètre et créer automatiquement en fonction de ses paramètre mais il pourra la modifier à sa guise et envoyer un mail avec le devis modifié pour qu'on en discute par après avec lui. 
 Ce devis interactif a pour but principal de aider le client à créer sa disposition idéal avec notre matériel.
 
 A priori la génération de la simulation se fera avec "svg" et sera dynamique en fonction des paramètres rentrer par l'utilisateur.
