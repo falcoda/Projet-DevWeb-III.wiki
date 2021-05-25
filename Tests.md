@@ -70,6 +70,7 @@ Si le test est réussi, le produit est fini et est prêt à être livré pour qu
 ### Test page matériel
 Dans cette page, nous testons : 
 
+* Si la navbar est bien présente
 * Si le react arrive bien dans la page lors du chargement
 * Si le matériel est bien ajouté
 * Si la fonction de tri fonctionne correctment
@@ -79,6 +80,7 @@ Dans cette page, nous testons :
 
 Dans cette page, nous testons : 
 
+* Si la navbar est bien présente
 * Si la page contact contient bien tout les formulaires 
 * Si la page contient un bouton submit
 * Si le formulaire s'envoit bien et que l'on reçoit bien une alerte indiquant que le message a bien été envoyé
@@ -88,7 +90,38 @@ Dans cette page, nous testons :
 
 Dans cette page, nous testons : 
 
+* Si la navbar est bien présente
 * Si la page contient bien le formulaire
 * Les boutons et fonctionnalités associés fonctionnent
 * Le devis est bien généré en fonction des choix du client 
 * Les prix et matériel sont bel et bien prit de la base de donnée
+
+
+### Test page profil
+
+Dans cette page, nous testons : 
+
+* Si la navbar est bien présente
+* Si la page profil contient bien tout les deux boutons (panier et commande)
+* Si lorsque l'on appuie sur le bouton "commande" cela affiche bien les commandes de l'utilisateur
+* Si l'on appuie sur le bouton détail présent dans l'onglet commande cela affiche bien le détail de la commande
+* Si lorsque l'on appuie sur le bouton "panier" cela affiche bien le panier de l'utilisateur
+* Si la connexion fonctionne bien
+
+
+### Test page authentification
+
+Dans cette page, nous testons : 
+
+* Si la navbar est bien présente
+* Si la page authentification contient bien tout les formulaires 
+* Si la page contient un bouton submit
+* Si la connexion fonctionne bien
+
+
+### Test page accueil
+
+Dans cette page, nous testons : 
+
+* Si la navbar est bien présente
+* Si la page accueil contient bien tout ses éléments
