@@ -18,13 +18,46 @@ Et donc la grande différence avec les test unitaire est que nous allons tester 
 C'est très important de tester si le prototype assemblé est fonctionnel et si il répond aux attentes du client.
 Il existe plusieurs méthodes pour les tests d'intégration, quelques exemples : Top-down, Bottom-up, Sandwich, ..
 
+Nous utilisons Postman afin de tester notre API 
+![test Postman](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/testInt%C3%A9gration.PNG)
+
 ### localhost:80/all-commande
 
 Dans cette page, nous testons : 
 
-* Si la commande est validée
-* Si le matériel est bien ajouté
-* Si la fonction de tri fonctionne correctment
+* Si la réponse est du JSON
+* Si le statut de la réponse est valide
+* Si la réponse contiant une commande valide
+
+### localhost:80/liste-utilisateur
+
+Dans cette page, nous testons : 
+
+* Si la réponse est du JSON
+* Si le statut de la réponse est valide
+* Si la réponse contiant un utilisateur corentda@hotmail.fr
+
+### localhost:80/nombre-materiel
+
+Dans cette page, nous testons : 
+
+* Si le matériel a été modifé 
+* Si le statut de la réponse est valide
+
+### localhost:80/send-mail
+
+Dans cette page, nous testons : 
+
+* Si le mail a été envoyé
+* Si le statut de la réponse est valide
+
+### localhost:80/materiels/json
+
+Dans cette page, nous testons : 
+
+* Si la réponse est du JSON
+* Si le statut de la réponse est valide
+* Si la réponse contient un mth30
 
 # Test end 2 end
 
