@@ -18,34 +18,13 @@ Et donc la grande différence avec les test unitaire est que nous allons tester 
 C'est très important de tester si le prototype assemblé est fonctionnel et si il répond aux attentes du client.
 Il existe plusieurs méthodes pour les tests d'intégration, quelques exemples : Top-down, Bottom-up, Sandwich, ..
 
+### localhost:80/all-commande
 
-## Test page matériel
 Dans cette page, nous testons : 
 
-* Si le react arrive bien dans la page lors du chargement
+* Si la commande est validée
 * Si le matériel est bien ajouté
 * Si la fonction de tri fonctionne correctment
-
-
-## Test page contact
-
-Dans cette page, nous testons : 
-
-* Si la page contact contient bien tout les formulaires 
-* Si la page contient un bouton submit
-* Si le formulaire s'envoit bien et que l'on reçoit bien une alerte indiquant que le message a bien été envoyé
-
-
-## Test page devis
-
-Dans cette page, nous testons : 
-
-* Si la page contient bien le formulaire
-* Les boutons et fonctionnalités associés fonctionnent
-* Le devis est bien généré en fonction des choix du client 
-* Les prix et matériel sont bel et bien prit de la base de données 
-
-(à faire)
 
 # Test end 2 end
 
@@ -55,4 +34,28 @@ Le test end 2 end est une technique qui va tester l'ensemble du produit du débu
 C'est donc le test final du projet et la grande différence avec le test d'intégration c'est que l'ont rajoute une couche en se mettant dans la peau de l'utilisateur.
 Si le test est réussi, le produit est fini et est prêt à être livré pour qu'il soit mit en ligne.
 
-pas encore implémentés
+### Test page matériel
+Dans cette page, nous testons : 
+
+* Si le react arrive bien dans la page lors du chargement
+* Si le matériel est bien ajouté
+* Si la fonction de tri fonctionne correctment
+
+
+### Test page contact
+
+Dans cette page, nous testons : 
+
+* Si la page contact contient bien tout les formulaires 
+* Si la page contient un bouton submit
+* Si le formulaire s'envoit bien et que l'on reçoit bien une alerte indiquant que le message a bien été envoyé
+
+
+### Test page devis
+
+Dans cette page, nous testons : 
+
+* Si la page contient bien le formulaire
+* Les boutons et fonctionnalités associés fonctionnent
+* Le devis est bien généré en fonction des choix du client 
+* Les prix et matériel sont bel et bien prit de la base de donnée
