@@ -20,6 +20,7 @@ Il existe plusieurs méthodes pour les tests d'intégration, quelques exemples :
 
 Nous utilisons Postman afin de tester notre API 
 ![test Postman](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/testInt%C3%A9gration.PNG)
+Voici le [lien](https://app.getpostman.com/join-team?invite_code=90cd33cce549b480b327f2af2cc5a7f8&ws=6ae5610d-f10f-4658-8bbf-9d63f2dd8786)
 
 ### localhost:80/all-commande
 
