@@ -4,10 +4,32 @@
 
 Il s'agit d'un type de faille de sécurité. Le cross-site scripting est le fait d'injecter du contenu dans une page afin d'effectuer des actions dans les navigateur web visitant le site. Il est également possible de rediriger vers d'autres site afin de faire de l'hameçonnage ou encore de voler les identifiants de connexions.
 
+Nous avons essayé d'effectué ce genre d'attaque sur notre site mais cela ne semble pas fonctionner.
+Cependant, nous nous sommes renseignés sur les protections contre ce genre d'attaque et avons trouvés le module "xss" de node js qui permet d'effectuer des tests sur les données envoyées vers le serveur.
+Voici le lien vers la documentation du module [xss](https://www.npmjs.com/package/xss)
+
 ## Sécurité contre les injections sqli 
 
 Il s'agit d'une méthode expoitant des failles de sécuritées d'une application intéragissant avec une base de donnée. 
-Elle permet d'injecter un morceau de requête dans la requête SQL en cours. Cela a pour but de compromettre la sécurité
+Elle permet d'injecter un morceau de requête dans la requête SQL en cours. Cela a pour but de compromettre la sécurité de la base de donnée.
+
+Pour se protéger contre ce genre d'attaque nous utilisons un outil du module mysql qui est de mettre un "?" à l'endroit ou on souhaite mettre une donnée dans la requête sql.
+Voici un petit exemple : 
+
+         connexion.query( 'SELECT * FROM utilisateurs WHERE id =?' , [ userId ] , function (results) { ... } );
+
+Voici la liste des valeurs qui sont échapées grâce au "?" : 
+* Les nombres restent inchangés
+* Les booléens sont convertis en true/false
+* Les objets de date sont convertis en 'YYYY-mm-dd HH:ii:ss'chaînes
+* Les tampons sont convertis en chaînes hexadécimales, par exemple X'0fa5'
+* Les chaînes sont échappées en toute sécurité
+* Les tableaux sont transformés en liste, par exemple ['a', 'b']en'a', 'b'
+* Les tableaux imbriqués sont transformés en listes groupées (pour les insertions groupées), par exemple [['a', 'b'], ['c', 'd']]se transforment en('a', 'b'), ('c', 'd')
+* Les objets qui ont une toSqlStringméthode seront .toSqlString()appelés et la valeur retournée est utilisée comme SQL brut.
+* Les objets sont transformés en key = 'val'paires pour chaque propriété énumérable sur l'objet. Si la valeur de la propriété est une fonction, elle est ignorée; si la valeur de la propriété est un objet, toString () est appelé dessus et la valeur renvoyée est utilisée.
+* undefined/ nullsont convertis enNULL
+* NaN/ Infinitysont laissés tels quels. MySQL ne les prend pas en charge, et essayer de les insérer en tant que valeurs déclenchera des erreurs MySQL jusqu'à ce qu'elles implémentent le support.
 
 ## Sécurisation
 
