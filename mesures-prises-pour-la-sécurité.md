@@ -28,8 +28,8 @@ Voici la liste des valeurs qui sont échapées grâce au "?" :
 * Les tableaux imbriqués sont transformés en listes groupées (pour les insertions groupées), par exemple [['a', 'b'], ['c', 'd']]se transforment en('a', 'b'), ('c', 'd')
 * Les objets qui ont une toSqlStringméthode seront .toSqlString()appelés et la valeur retournée est utilisée comme SQL brut.
 * Les objets sont transformés en key = 'val'paires pour chaque propriété énumérable sur l'objet. Si la valeur de la propriété est une fonction, elle est ignorée; si la valeur de la propriété est un objet, toString () est appelé dessus et la valeur renvoyée est utilisée.
-* undefined/ nullsont convertis enNULL
-* NaN/ Infinitysont laissés tels quels. MySQL ne les prend pas en charge, et essayer de les insérer en tant que valeurs déclenchera des erreurs MySQL jusqu'à ce qu'elles implémentent le support.
+* undefined/ nullsont convertis en NULL
+* NaN/ Infinity sont laissés tels quels. MySQL ne les prend pas en charge, et essayer de les insérer en tant que valeurs déclenchera des erreurs MySQL jusqu'à ce qu'elles implémentent le support.
 
 ## Sécurisation
 
