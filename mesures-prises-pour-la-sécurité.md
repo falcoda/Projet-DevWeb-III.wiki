@@ -64,6 +64,12 @@ Nous limitons le nombre de requètes a 250 par minutes.
 
 Dans le cas ou des personnes arriveraient a faire tomber notre site internet, nous utilisons le module node js "forever" afin d'assurer un redémarrage automatique du serveur.
 
+### installation 
+
+Il faut utiliser cette commande : 
+sudo npm install forever -g
+
+
 ### Commandes utiles
 
 * sudo forever start server.js : afin de démarrer le serveur
