@@ -77,6 +77,6 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 22. (R) En tant que gestionnaire du site, je souhaite avoir un captcha afin d'éviter les attaques de pirates informatiques.
 23. (I) En tant qu'utilisateur du site, je souhaite pouvoir modifier mes informations personnelles.
 24. (R) En tant que gestionnaire du site, je souhaite que les photos soient stockées dans la base de donnée.
-25. (I) En tant qu'utilisateur du site, je souhaite pouvoir voir les évenements auquel a participé l'ASBL.
+25. (I et R) En tant qu'utilisateur du site, je souhaite pouvoir voir les évenements auquel a participé l'ASBL.
 26. (I) En tant qu'utilisateur du site, je souhaite pouvoir filtrer mes commandes.
 27. (I) En tant qu'utilisateur du site, je souhaite pouvoir contacter l'ASBL au sujet d'une commandes.
