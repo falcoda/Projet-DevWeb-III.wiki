@@ -69,10 +69,14 @@ Il s'agit des utilisateurs ayants la totalités des fonctionnalitées présentes
 18. (I et R) En tant qu'utilisateur je souhaite garder la connexion à mon compte avec un cookie lorsque je change de page sur le site ou lorsque je ferme et réouvre mon navigateur internet.
 19. (NI et I) En tant qu'utilisateur je souhaite pouvoir demander un devis automatiser suite à la simulation. [*](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Backlog-Alexandre)
 20. (NI , I et R) En tant qu'utilisateur je souhaite utiliser une barre de navigation afin de naviguer facilement sur le site
-21. (R) En tant que gestionnaire du site, je souhaite avoir un captcha afin d'éviter les attaques de pirates informatiques.
 
 
+# Users stories a implémenter dans le futur 
 
-
-
-
+21. (I) En tant qu'utilisateur du site, je souhaite pouvoir indiquer la date à la quelle se passe mon évenement.
+22. (R) En tant que gestionnaire du site, je souhaite avoir un captcha afin d'éviter les attaques de pirates informatiques.
+23. (I) En tant qu'utilisateur du site, je souhaite pouvoir modifier mes informations personnelles.
+24. (R) En tant que gestionnaire du site, je souhaite que les photos soient stockées dans la base de donnée.
+25. (I) En tant qu'utilisateur du site, je souhaite pouvoir voir les évenements auquel a participé l'ASBL.
+26. (I) En tant qu'utilisateur du site, je souhaite pouvoir filtrer mes commandes.
+27. (I) En tant qu'utilisateur du site, je souhaite pouvoir contacter l'ASBL au sujet d'une commandes.
