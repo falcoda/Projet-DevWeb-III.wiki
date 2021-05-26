@@ -1,5 +1,16 @@
 # Sécurité du Serveur
 
+## Sécurité contre xss (cross-site scripting)
+
+Il s'agit d'un type de faille de sécurité. Le cross-site scripting est le fait d'injecter du contenu dans une page afin d'effectuer des actions dans les navigateur web visitant le site. Il est également possible de rediriger vers d'autres site afin de faire de l'hameçonnage ou encore de voler les identifiants de connexions.
+
+## Sécurité contre les injections sqli 
+
+Il s'agit d'une méthode expoitant des failles de sécuritées d'une application intéragissant avec une base de donnée. 
+Elle permet d'injecter un morceau de requête dans la requête SQL en cours. Cela a pour but de compromettre la sécurité
+
+## Sécurisation
+
 1. Afin de sécuriser au mieux notre serveur nous avons mis en place le protocole https.
 
 Voici comment nous nous y sommes pris :
