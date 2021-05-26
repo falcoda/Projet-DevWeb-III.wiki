@@ -18,3 +18,4 @@
 | nodemon | 2.0.7" |
 | react | 17.0.2 |
 | react-dom | 17.0.2 |
+| forever | 3.0.4 |
