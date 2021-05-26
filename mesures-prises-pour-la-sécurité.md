@@ -60,3 +60,13 @@ Nous avons paramètrer le plugin de la manière suivante :
 
 Nous limitons le nombre de requètes a 250 par minutes.
 
+## Module Forever 
+
+Dans le cas ou des personnes arriveraient a faire tomber notre site internet, nous utilisons le module node js "forever" afin d'assurer un redémarrage automatique du serveur.
+
+### Commandes utiles
+
+* sudo forever start server.js : afin de démarrer le serveur
+* sudo forever list : afin de lister les processus de forever
+* sudo forever stopall : afin d'arreter le site
+* sudo forever restartall : afin de redémarrer le site
