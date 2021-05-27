@@ -29,3 +29,14 @@ Voici la liste des taches auxquelle j'ai participé :
 
 ## Conclusion 
 
+Ce projet m'a permis de découvrir de nouvelles technologies très intéressantes. En effet, grâce à lui j'ai appris à utiliser de nouvelles technologies.
+Je suis fier d'avoir appris à utiliser ces nouveaux frameworks et outils. Il n'est pas toujours facile d'apprendre de nouvelles choses, et ce projet a pris de prover que j'étais capable d'utiliser des outils que je ne connaissais pas.
+
+Bien que le site ne soit pas totalement terminé. Celui-ci est en bonne voie pour être déployé pour notre ASBL. Certaines modifications vont tout de même devoir être apportées avant de pouvoir publier celui-ci. 
+
+En comparaison à l'année précédente, notre site est beaucoup mieux. L'utilisation de framework et d'autres technologies rendent celui-ci plus interactif et plus intéressant pour la suite de notre ASBL.
+
+Bien que nous n'ayons pas tous la même définition du travail de groupe, celui-ci c'est relativement bien passé. Quelques difficultés ont tout de même été rencontrées, mais nous avons réussi à les surmonter. Les outils tels que Clockify ou Trello sont très intéressants afin de gérer ce travail de groupe. L'intégration de ceux-ci au projet est intéressante. Cependant, un cours plus approfondi sur l'utilisation de ceux-ci aurait été intéressant.
+
+Dans l'ensemble je suis satisfait de mon travail. Néanmoins, par manque de temps nous n'avons pas réussi à implémenter toutes les fonctionnalités désirées. Il reste donc un peu de travail avant que je puisse mettre mon site en fonctionnement.
+
