@@ -32,7 +32,7 @@ Voici la liste des taches auxquelle j'ai participé :
 Ce projet m'a permis de découvrir de nouvelles technologies très intéressantes. En effet, grâce à lui j'ai appris à utiliser de nouveaux frameworks et langages de programmation.
 Je suis fier d'avoir appris à utiliser ces nouveaux frameworks et outils. Il n'est pas toujours facile d'apprendre de nouvelles choses, et ce projet a permis de prouver que je suis capable d'utiliser des outils que je ne connais pas.
 
-Bien que le site ne soit pas totalement terminé. Celui-ci est en bonne voie pour être déployé pour notre ASBL. Certaines modifications vont tout de même devoir être apportées avant de pouvoir publier celui-ci. 
+Même si le site n'est pas totalement terminé, celui-ci est en bonne voie pour être déployé pour notre ASBL. Certaines modifications vont tout de même devoir être apportées avant de pouvoir publier celui-ci. 
 
 En comparaison à l'année précédente, notre site est beaucoup mieux. L'utilisation de framework et d'autres technologies rendent celui-ci plus interactif et plus intéressant pour l'utilisation que va en faire notre ASBL.
 
