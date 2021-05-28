@@ -6,7 +6,7 @@ Tout d'abord pour pouvoir crypter une information dans le serveur, nous avons be
 
 Pour l'installer il faut écrire `npm intall crypto` dans la console du serveur node js. Il faut ensuite importer la librairie en écrivant `import crypto from "crypto";` dans notre serveur.js
 
-## Initialisation de la clé de cryptage et du vecteur d'initiation:
+## Initialisation de la clé de cryptage et du vecteur d'initiation
 
 Pour crypter des informations, nous avons besoin d'une clé de cryptage qui sera invisible à l'utilisateur (donc dans le serveur) et d'un vecteur d'initiation qui rendra aléatoire la clé à chaque fois que l'utilisateur se connecte.
 Cela se fera avec ce code:
@@ -37,7 +37,7 @@ Pour décrypter l'information, nous le faisons au niveau de tous les appels à l
     `return s;`
 `}`
 
-## Sources:
+## Sources
 
 [Vidéo de présentation de crypto](https://www.youtube.com/watch?v=heldAl8Cfr4&t=257s)
 
