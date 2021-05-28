@@ -4,14 +4,14 @@
 
 Actuellement voici les chiffres liés à mon travail : 
 
-* 109 Heures au total 
-      71H de User stories
-      24H de taches techniques
-      14H de taches non techniques
+* 135.32 Heures au total 
+      76.2H de User stories
+      41.18H de taches techniques
+      18H de taches non techniques
 
-* 59 commits
+* 74 commits
 * 10 Users stories terminées
-* 12 taches non techniques
+* 13 taches non techniques
 * 7 taches techniques
 
 Voici la liste des taches auxquelles j'ai participé : 
