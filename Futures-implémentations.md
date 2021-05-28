@@ -36,3 +36,9 @@ Pour décrypter l'information, nous le faisons au niveau de tous les appels à l
     `console.log(s);`
     `return s;`
 `}`
+
+## Sources:
+
+[Vidéo de présentation de crypto](https://www.youtube.com/watch?v=heldAl8Cfr4&t=257s)
+
+[Documentation sur la librairie crypto](https://nodejs.org/api/crypto.html#crypto_crypto)
