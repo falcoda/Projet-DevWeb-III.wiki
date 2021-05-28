@@ -8,4 +8,4 @@
 
 # L'équipe 
 
-![équipe graphique](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/clockifyTous.PNG)
+![équipe graphique](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/clockifyRecap.PNG)
