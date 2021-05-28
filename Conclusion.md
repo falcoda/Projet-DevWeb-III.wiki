@@ -1,4 +1,4 @@
-# Conclusion de Corentin
+# Corentin
 
 ## Participation 
 
@@ -40,7 +40,7 @@ Bien que nous n'ayons pas tous la même définition du travail de groupe, celui-
 
 Dans l'ensemble je suis satisfait de mon travail. Néanmoins, par manque de temps nous n'avons pas réussi à implémenter toutes les fonctionnalités désirées. Il reste donc un peu de travail avant que je puisse mettre mon site en fonctionnement.
 
-# Conclusion de Maxime
+# Maxime
 
 ## Participation 
 
