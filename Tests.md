@@ -2,20 +2,19 @@
 
 ## Définition
 
-Tout d'abord le test unitaire est le premier test à effectuer sur son produit car il va tester séparément chaque "portion"(ou unitée). Ainsi il sera possible de détecté les petites erreurs locales et il est important que chaque unité soit testée scrupuleusement.
-Pour réaliser les différents test sur ses unités , on y défini des valeurs d'entrée et de sortie du test et si les valeurs prévue ne sont pas les mêmes que celles qu'on reçoit l'erreur est détectée et corrigée.
-Et donc via le test unitaire, on s'assure que l'unité testée répond aux spécifications fonctionnelles et qu'elle fonctionne correcteur en toute circonstances.
+Tout d'abord le test unitaire est le premier test à effectuer sur son produit car il va tester séparément chaque "portion"(ou unité). Ainsi il sera possible de détecter les petites erreurs locales et il est important que chaque unité soit testée scrupuleusement.
+Pour réaliser les différents tests sur ces unités , on y définit des valeurs d'entrée et de sortie du test et si les valeurs prévues ne sont pas les mêmes que celles qu'on reçoit l'erreur est détectée et corrigée.
+Et donc via le test unitaire, on s'assure que l'unité testée répond aux spécifications fonctionnelles et qu'elle fonctionne correctement en toute circonstance.
 
 Pas encore implémentés
 
-# Tests d'intégrations
+# Tests d'intégration
 
 ## Définition
-Tout d'abord le test d'intégration est la suite logique au test unitaire car après avoir tester les unités individuellement.
-Il va naturellement détecté les erreurs qui n'ont pas été détecté par les tests unitaires. 
+Tout d'abord le test d'intégration est la suite logique au test unitaire car après avoir tester les unités individuellement, il va naturellement détecté les erreurs qui n'ont pas été détectées par les tests unitaires. 
 On va principalement vérifier l'aspect fonctionnel, les performances et la fiabilité du logiciel.
-Et donc la grande différence avec les test unitaire est que nous allons tester le produit au complet et non plus chaque unité du produit séparément. 
-C'est très important de tester si le prototype assemblé est fonctionnel et si il répond aux attentes du client.
+Et donc la grande différence avec les tests unitaires est que nous allons tester le produit au complet et non plus chaque unité du produit séparément. 
+C'est très important de tester si le prototype assemblé est fonctionnel et s'il répond aux attentes du client.
 Il existe plusieurs méthodes pour les tests d'intégration, quelques exemples : Top-down, Bottom-up, Sandwich, ..
 
 Nous utilisons Postman afin de tester notre API 
@@ -70,7 +69,7 @@ Dans cette page, nous testons :
 
 Le test end 2 end est une technique qui va tester l'ensemble du produit du début à la fin sans rien oublier. Il permet de vérifier que toutes les pièces assemblées sont fonctionnelles du point de vue utilisateur. L'objectif principal ici est de tester si l'expérience de l'utilisateur se déroule sans problème et donc la technique la plus répandue est de simuler le scénario de l'utilisateur qui utilise le produit fini pour voir si il ne rencontre aucun soucis.
 C'est donc le test final du projet et la grande différence avec le test d'intégration c'est que l'ont rajoute une couche en se mettant dans la peau de l'utilisateur.
-Si le test est réussi, le produit est fini et est prêt à être livré pour qu'il soit mit en ligne.
+Si le test est réussi, le produit est fini et est prêt à être livré pour qu'il soit mis en ligne.
 
 ### Test page matériel
 Dans cette page, nous testons : 
