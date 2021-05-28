@@ -14,7 +14,7 @@ Actuellement voici les chiffres liés à mon travail :
 * 12 taches non techniques
 * 7 taches techniques
 
-Voici la liste des taches auxquelle j'ai participé : 
+Voici la liste des taches auxquelles j'ai participé : 
 
 * 1 (NI et I) En tant qu'utilisateur je souhaite avoir une description de l'ASBL afin de me renseigner sur celle-ci.
 * 4 (R) En tant que responsable de l'ASBL je souhaite pouvoir modifier le nombre d'exemplaire d'un matériel afin de ne pas devoir réencoder celui-ci.
