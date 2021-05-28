@@ -82,6 +82,6 @@ Ensuite, je trouve que nous avons créé un site plutôt beau et fonctionnel. No
 
 Par après, si je devais comparer ce projet avec celui que nous avons du réaliser l'année passée, je dirai qu'il a forcément été beaucoup plus compliqué et long à faire mais cela n'a fait que rendre le site meilleur. Je suis beaucoup plus fier de celui-ci.
 
-De plus, pour ce qui est du travail de groupe, j'ai souvent travaillé de mon côté tout simplement pour réaliser mes propres tâches. Mais je n'ai pas délaissé le groupe pour autant puisque je venais prendre des informations sur les modifications apportées au projet à chaque fois que je commençais à travailler. J'ai aussi fait beaucoup d'appels discord avec les autres personnes du groupe quand j'avais besoin d'aide, pour aider ou avant chaque coaching pour faire le point.
+De plus, pour ce qui est du travail de groupe, j'ai parfois travaillé de mon côté tout simplement pour réaliser mes propres tâches. Mais je n'ai pas délaissé le groupe pour autant puisque je venais prendre des informations sur les modifications apportées au projet à chaque fois que je commençais à travailler. J'ai aussi fait beaucoup d'appels discord avec les autres personnes du groupe quand j'avais besoin d'aide, pour aider ou avant chaque coaching pour faire le point.
 
 Pour finir, ce projet est pour moi une réussite et j'ai apprécié y participer. C'était un gros travail et nous avons quasiment fini ce que nous avions prévu de faire.
