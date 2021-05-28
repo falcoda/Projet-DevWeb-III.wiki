@@ -39,12 +39,11 @@
 * [liste de toutes les logiciels/outils](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/liste-de-toutes-les-logiciels-outils)
 * [ mesures prises d'un point de vue légal](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/mesures-d'un-point-de-vue-l%C3%A9gal)
 * [Tests de sécurité](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/V%C3%A9rification-par-des-sites-externes)
-* [Cryptage d'informations](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Cryptage-d'informations)
 # Document utile
 
 * [Sources](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Sources)
 * [Fonctionnement du groupe](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Fonctionnement-du-groupe)
 
 # Conclusion
-
+* [Futures implémentations](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Futures-impl%C3%A9mentations)
 * [Conclusion](https://github.com/corentinDallenogare/Projet-DevWeb-III/wiki/Conclusion)
