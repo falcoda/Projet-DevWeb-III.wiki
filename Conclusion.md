@@ -56,12 +56,12 @@ Actuellement voici les chiffres liés à mon travail :
 
 Voici la liste des taches auxquelle j'ai participé : 
 
-* 3. (R) En tant que responsable de l'ASBL je souhaite pouvoir rajouter du matériel sur le site afin de ne pas devoir passer par créateur du site.
-* 6. (NI) En tant qu'utilisateur je souhaite pouvoir m'inscrire afin d'enregistrer mes choix de matériels.
-* 8. (I) En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin d'enregistrer mes choix de matériels.
-* 17. (NI et I) En tant qu'utilisateur je souhaite pouvoir trier la liste de matériel en fonction de leurs catégories.
-* 18. (I et R) En tant qu'utilisateur je souhaite garder la connexion à mon compte avec un cookie lorsque je change de page sur le site ou lorsque je ferme et réouvre mon navigateur internet.
-* 20. (NI , I et R) En tant qu'utilisateur je souhaite utiliser une barre de navigation afin de naviguer facilement sur le site
+* 3 (R) En tant que responsable de l'ASBL je souhaite pouvoir rajouter du matériel sur le site afin de ne pas devoir passer par créateur du site.
+* 6 (NI) En tant qu'utilisateur je souhaite pouvoir m'inscrire afin d'enregistrer mes choix de matériels.
+* 8 (I) En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin d'enregistrer mes choix de matériels.
+* 17 (NI et I) En tant qu'utilisateur je souhaite pouvoir trier la liste de matériel en fonction de leurs catégories.
+* 18 (I et R) En tant qu'utilisateur je souhaite garder la connexion à mon compte avec un cookie lorsque je change de page sur le site ou lorsque je ferme et réouvre mon navigateur internet.
+* 20 (NI , I et R) En tant qu'utilisateur je souhaite utiliser une barre de navigation afin de naviguer facilement sur le site
 * Mise en place de la DB
 * Création des tables de la db
 * Création du trello
