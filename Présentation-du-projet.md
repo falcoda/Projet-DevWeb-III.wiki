@@ -1,6 +1,6 @@
-Notre projet a pour but de développer un site internet pour Fal'ohm System qui est une ASBL visant à louer du matériel audio et visuel pour des évenements musicaux.
+Notre projet a pour but de développer un site internet pour Falc'ohm System qui est une ASBL visant à louer du matériel audio et visuel pour des événements musicaux.
 
-Le site comportera plusieurs fonctionnalités, la première est l'affichage de la position des enceintes et leur nombre dans une pièce en fonction de plusieurs paramètres que l'utilisateur aura choisi, cela sert à donner la meilleure combinaison d'enceintes possible pour chaque type d'évenement ou de salle. Par exemple une grande salle va demander un son plus puissant qu'une petite, donc plus d'enceintes. Mais il ne faudra pas le même nombre d'enceintes pour un mariage que pour une scène de festival.
+Le site comportera plusieurs fonctionnalités, la première est l'affichage de la position des enceintes et leur nombre dans une pièce en fonction de plusieurs paramètres que l'utilisateur aura choisi, cela sert à donner la meilleure combinaison d'enceinte possible pour chaque type d'événement ou de salle. Par exemple une grande salle va demander un son plus puissant qu'une petite, donc plus d'enceintes. Mais il ne faudra pas le même nombre d'enceintes pour un mariage que pour une scène de festival.
 
 Ensuite l'utilisateur aura la possibilité de contacter l'ASBL directement depuis le site, il y aura une page du site consacrée à cela. Sur cette page, si nous voulons envoyer un mail au support de l'ASBL, il suffira d'entrer son email dans le premier champ et écrire son message dans le deuxième.
 
