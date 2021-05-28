@@ -6,8 +6,8 @@
 
 ![clockify de françois](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/francois_clockify.png)
 
-# Clockify de maxime : 
-![Clockify de françois ](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/clockifyAlexandreDerwa.PNG)
+# Clockify de alexandre : 
+![Clockify de alexandre ](https://github.com/corentinDallenogare/Projet-DevWeb-III/blob/main/clockifyAlexandreDerwa.PNG)
 
 # L'équipe 
 
