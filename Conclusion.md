@@ -47,7 +47,7 @@ Dans l'ensemble je suis satisfait de mon travail. Néanmoins, par manque de temp
 Actuellement voici les chiffres liés à mon travail : 
 
 * 100 Heures au total 
-      N'ayant pas précisé depuis le début si je travaillais sur des tâches techniques ou non techniques, je n'ai pas les heures de celles-ci.
+      (n'ayant pas précisé depuis le début si je travaillais sur des tâches techniques ou non techniques, je n'ai pas les heures de celles-ci.)
 
 * 38 commits
 * 6 Users stories terminées
